@@ -55,7 +55,7 @@ export function validateRecipe(recipe) {
   if (!isPlainObject(recipe.source)) {
     fail(recipe, "falta source.");
   }
-  if (!["original", "comunitaria", "adaptada"].includes(recipe.source.kind)) {
+  if (!["original", "comunitaria", "adaptada", "usuario"].includes(recipe.source.kind)) {
     fail(recipe, `source.kind inválido (${recipe.source.kind}).`);
   }
   if (typeof recipe.source.name !== "string" || recipe.source.name.trim() === "") {
@@ -120,6 +120,11 @@ export function validateRecipe(recipe) {
 
   if (!Array.isArray(recipe.notes) || recipe.notes.some((n) => typeof n !== "string")) {
     fail(recipe, "notes debe ser un arreglo de strings.");
+  }
+  if (recipe.equipment != null) {
+    if (!Array.isArray(recipe.equipment) || recipe.equipment.some((e) => typeof e !== "string" || e.trim() === "")) {
+      fail(recipe, "equipment debe ser un arreglo de strings.");
+    }
   }
   if (recipe.image != null && typeof recipe.image !== "string") {
     fail(recipe, "image debe ser string o null.");

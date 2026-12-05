@@ -1,4 +1,4 @@
-const CACHE = "dailychef-v1.0.0";
+const CACHE = "dailychef-v1.1.0";
 
 const ASSETS = [
   "./",
@@ -14,6 +14,7 @@ const ASSETS = [
   "./js/views/library.js",
   "./js/views/recipe.js",
   "./js/views/guided.js",
+  "./js/views/create.js",
   "./js/views/history.js",
   "./js/views/settings.js",
   "./data/recipes.json",

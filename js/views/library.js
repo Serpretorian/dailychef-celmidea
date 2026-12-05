@@ -62,13 +62,18 @@ function cardHTML(recipe) {
   const progress = getProgress(recipe.id);
   const rating = getRating(recipe.id);
   const isActive = progress && progress.status === "active";
+  const isMine = recipe.source.kind === "usuario";
   const stars = rating.stars;
 
-  let badge = "";
+  const badges = [];
   if (isActive) {
-    badge = `<span class="badge badge--active">En curso · paso ${progress.progressStep + 1}</span>`;
-  } else if (rating.timesCooked > 0) {
-    badge = `<span class="badge badge--done">Preparada${rating.timesCooked > 1 ? ` ×${rating.timesCooked}` : ""}</span>`;
+    badges.push(`<span class="badge badge--active">En curso · paso ${progress.progressStep + 1}</span>`);
+  }
+  if (isMine) {
+    badges.push('<span class="badge badge--mine">Mía</span>');
+  }
+  if (!isMine && rating.timesCooked > 0) {
+    badges.push(`<span class="badge badge--done">Preparada${rating.timesCooked > 1 ? ` ×${rating.timesCooked}` : ""}</span>`);
   }
 
   const ratingHTML =
@@ -77,13 +82,13 @@ function cardHTML(recipe) {
       : `<span class="card__rating card__rating--empty">Sin valorar</span>`;
 
   return `
-    <a class="card" href="#/recipe/${esc(recipe.id)}">
+    <a class="card${isMine ? " card--mine" : ""}" href="#/recipe/${esc(recipe.id)}">
       <div class="card__top">
         <div>
           <div class="card__title">${esc(recipe.title)}</div>
           <div class="card__cat">${esc(recipe.category)}</div>
         </div>
-        ${badge}
+        <div class="card__badges">${badges.join("")}</div>
       </div>
       <div class="card__meta">
         <span>${ICONS.clock}${esc(fmtMinutes(recipe.totalMinutes))}</span>
@@ -110,6 +115,7 @@ function visibleRecipes(ctx) {
 
       if (filters.status === "probadas" && !tried) return false;
       if (filters.status === "sin-probar" && tried) return false;
+      if (filters.status === "mias" && recipe.source.kind !== "usuario") return false;
       if (filters.status === "en-curso" && !(progress && progress.status === "active")) return false;
 
       return matchesQuery(recipe, query);
@@ -161,6 +167,7 @@ export function render(container, ctx) {
         </select>
         <select id="statusFilter" aria-label="Filtrar por estado">
           <option value="todas"${filters.status === "todas" ? " selected" : ""}>Todas</option>
+          <option value="mias"${filters.status === "mias" ? " selected" : ""}>Mías</option>
           <option value="en-curso"${filters.status === "en-curso" ? " selected" : ""}>En curso</option>
           <option value="sin-probar"${filters.status === "sin-probar" ? " selected" : ""}>Sin probar</option>
           <option value="probadas"${filters.status === "probadas" ? " selected" : ""}>Probadas</option>

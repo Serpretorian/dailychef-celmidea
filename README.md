@@ -5,7 +5,8 @@ multicooker **Midea Daily Food 5.7 L (MY-PC6007B)**. Replica la experiencia de
 cocina guiada de las Thermomix: recetas paso a paso, con los botones reales del
 panel, memoria de progreso y valoración personal.
 
-- **49 recetas** normalizadas al panel chileno, en 10 categorías.
+- **49 recetas** normalizadas al panel chileno, en 10 categorías, más las que
+  crees tú con el formulario integrado.
 - Funciona **100 % sin internet** después de la primera carga.
 - Sin cuentas, sin backend, sin analítica: los datos viven en el teléfono.
 - Probada con auditoría Lighthouse: 100 en accesibilidad, buenas prácticas y SEO.
@@ -15,6 +16,7 @@ panel, memoria de progreso y valoración personal.
 | Función | Detalle |
 |---|---|
 | Biblioteca | Buscador por receta/ingrediente (sin acentos), filtros por categoría, dificultad y estado. |
+| Recetas propias | Formulario para crear y editar recetas: ingredientes con medidas, equipo, notas, pasos con función/tiempo/tapa/válvula/nivel, tips y temporizador. Se marcan en verde como «Mía» y entran al respaldo. |
 | Ingredientes | Lista agrupada para preparar todo antes de encender la olla. |
 | Modo guiado | Un paso por pantalla, chips de función/tiempo/válvula/nivel/tapa, tips. |
 | Memoria | «Siguiente» avanza; «Atrás» revisa sin perder el avance real; «Volver a donde quedé» retoma. Sobrevive cerrar la app. |
@@ -38,6 +40,23 @@ para siempre sin internet.
 
 > Si la URL todavía no está publicada, sigue la sección «Despliegue».
 
+## Crear tus propias recetas
+
+Pestaña **Crear** (o el botón «Editar receta» en las que ya son tuyas):
+
+- Título, categoría, dificultad, porciones, tiempo total, etiquetas y advertencia
+  de seguridad (legumbres / líquidos que espuman).
+- Ingredientes con cantidad, unidad y nombre; lista de equipo; notas.
+- Paso a paso: cada paso puede llevar **función del panel, minutos, tapa,
+  válvula, nivel de presión, tip y temporizador**. Los campos que dejes vacíos
+  simplemente no se muestran en el modo guiado.
+- Fuente y enlace (por ejemplo, el video de YouTube donde la encontraste).
+- Las recetas propias aparecen con el sello verde **«Mía»**, se pueden editar o
+  eliminar, y se incluyen en «Exportar mis datos».
+
+> Las recetas propias se guardan en el almacenamiento del navegador. Si alguna
+> vez borras los datos del sitio, restáuralas desde un respaldo exportado.
+
 ## Desarrollo local
 
 No hay build step: se sirve la carpeta tal cual.
@@ -55,7 +74,7 @@ Comprobaciones:
 
 ```bash
 node tools/validate.mjs     # valida las 49 recetas contra el panel real
-node tools/test-store.mjs   # 31 pruebas de progreso, valoraciones y respaldo
+node tools/test-store.mjs   # 45 pruebas de progreso, valoraciones, respaldo y recetas propias
 node tools/make-icons.mjs   # regenera los íconos PNG
 ```
 
@@ -119,8 +138,8 @@ js/store.js             progreso, estrellas, notas, export/import
 js/timer.js             temporizador global persistente
 js/ui.js                helpers de presentación
 js/app.js               router hash + arranque
-js/views/               library, recipe, guided, history, settings
-data/recipes.json       49 recetas
+js/views/               library, recipe, guided, create, history, settings
+data/recipes.json       49 recetas incluidas
 data/recipes.meta.json  fuentes y fecha de compilación
 tools/                  validación, tests e íconos (solo desarrollo)
 PLAN.md                 decisiones de producto y arquitectura
@@ -148,6 +167,7 @@ la primera vez.
 
 ## Datos y privacidad
 
-Todo el estado (progreso, estrellas, notas) se guarda en `localStorage` del
-navegador bajo `dailychef.state.v1`. No se envía nada a ningún servidor. Si se
-borran los datos del sitio, se puede restaurar desde un respaldo exportado.
+Todo el estado (progreso, estrellas, notas y recetas creadas por ti) se guarda
+en `localStorage` del navegador bajo `dailychef.state.v1`. No se envía nada a
+ningún servidor. Si se borran los datos del sitio, se puede restaurar desde un
+respaldo exportado.

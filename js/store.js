@@ -17,6 +17,7 @@ function defaultState() {
   return {
     progress: {},
     ratings: {},
+    userRecipes: [],
     settings: { fontSize: "normal", soundOn: true },
   };
 }
@@ -56,6 +57,16 @@ function normalizeState(raw) {
       fontSize: raw.settings.fontSize === "grande" ? "grande" : "normal",
       soundOn: raw.settings.soundOn !== false,
     };
+  }
+
+  if (Array.isArray(raw.userRecipes)) {
+    base.userRecipes = raw.userRecipes.filter(
+      (recipe) =>
+        recipe &&
+        typeof recipe === "object" &&
+        typeof recipe.id === "string" &&
+        typeof recipe.title === "string",
+    );
   }
 
   return base;
@@ -126,6 +137,52 @@ export function getRating(recipeId) {
 export function isCooked(recipeId) {
   const rating = state.ratings[recipeId];
   return Boolean(rating && rating.timesCooked > 0);
+}
+
+/* --------------------------------------------------------------------------
+ * User-created recipes (stored on this device, included in backups)
+ * ------------------------------------------------------------------------ */
+
+export function getUserRecipes() {
+  return state.userRecipes.map((recipe) => ({ ...recipe }));
+}
+
+export function getUserRecipe(recipeId) {
+  const recipe = state.userRecipes.find((item) => item.id === recipeId);
+  return recipe ? { ...recipe } : null;
+}
+
+export function isUserRecipe(recipeId) {
+  return state.userRecipes.some((item) => item.id === recipeId);
+}
+
+export function upsertUserRecipe(recipe) {
+  const now = new Date().toISOString();
+  const index = state.userRecipes.findIndex((item) => item.id === recipe.id);
+  const record = {
+    ...recipe,
+    source: { ...recipe.source, kind: "usuario" },
+    createdAt: recipe.createdAt ?? (index >= 0 ? state.userRecipes[index].createdAt : now),
+    updatedAt: now,
+  };
+
+  if (index >= 0) {
+    state.userRecipes[index] = record;
+  } else {
+    state.userRecipes.push(record);
+  }
+  persist();
+  return { ...record };
+}
+
+export function deleteUserRecipe(recipeId) {
+  const before = state.userRecipes.length;
+  state.userRecipes = state.userRecipes.filter((item) => item.id !== recipeId);
+  if (state.userRecipes.length === before) return false;
+  delete state.progress[recipeId];
+  delete state.ratings[recipeId];
+  persist();
+  return true;
 }
 
 /* --------------------------------------------------------------------------
@@ -298,6 +355,7 @@ export function exportData() {
       exportedAt: nowIso(),
       progress: state.progress,
       ratings: state.ratings,
+      userRecipes: state.userRecipes,
       settings: state.settings,
     },
     null,
@@ -319,6 +377,7 @@ export function importData(text) {
   const incoming = normalizeState(parsed);
   let ratingsImported = 0;
   let progressImported = 0;
+  let userRecipesImported = 0;
 
   for (const [id, incomingRating] of Object.entries(incoming.ratings)) {
     const current = state.ratings[id];
@@ -347,9 +406,20 @@ export function importData(text) {
     }
   }
 
+  for (const incomingRecipe of incoming.userRecipes) {
+    const index = state.userRecipes.findIndex((item) => item.id === incomingRecipe.id);
+    if (index === -1) {
+      state.userRecipes.push(incomingRecipe);
+      userRecipesImported += 1;
+    } else if ((incomingRecipe.updatedAt ?? "") > (state.userRecipes[index].updatedAt ?? "")) {
+      state.userRecipes[index] = incomingRecipe;
+      userRecipesImported += 1;
+    }
+  }
+
   state.settings = { ...state.settings, ...incoming.settings };
   persist();
-  return { ratingsImported, progressImported };
+  return { ratingsImported, progressImported, userRecipesImported };
 }
 
 export function resetAllData() {

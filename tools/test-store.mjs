@@ -5,6 +5,8 @@
 
 import assert from "node:assert/strict";
 
+import { validateRecipe } from "../js/schema.js";
+
 class MemoryStorage {
   constructor() {
     this.map = new Map();
@@ -113,4 +115,59 @@ ok(store.getRating(ID).stars === 4, "importar conserva las estrellas");
 ok(store.getRating(ID).personalNote === "menos sal la próxima", "importar conserva la nota");
 ok(store.getRating(ID).timesCooked === 1, "importar conserva el conteo");
 
-console.log(`✓ ${checks} comprobaciones de estado y semántica de progreso OK`);
+/* --- user-created recipes --- */
+const USER_ID = "mi-receta-test";
+const userRecipe = {
+  id: USER_ID,
+  title: "Mi receta de prueba",
+  category: "Carnes",
+  servings: 2,
+  difficulty: "facil",
+  totalMinutes: 20,
+  tags: ["propia"],
+  risk: null,
+  source: { kind: "usuario", name: "Receta propia", url: null },
+  ingredients: [{ group: "Ingredientes", qty: "1", unit: "kg", item: "pollo" }],
+  steps: [
+    {
+      text: "Cocina el pollo.",
+      device: { function: "Pollo", timeMinutes: 15, lid: "cerrada", valve: "Sealing", level: "A Punto" },
+      tip: null,
+      timer: true,
+    },
+  ],
+  notes: ["nota"],
+  equipment: ["espátula"],
+  image: null,
+};
+
+store.upsertUserRecipe(userRecipe);
+ok(store.getUserRecipes().length === 1, "guarda una receta propia");
+ok(store.isUserRecipe(USER_ID), "reconoce la receta como propia");
+ok(store.getUserRecipes()[0].source.kind === "usuario", "marca la fuente como usuario");
+ok(typeof store.getUserRecipe(USER_ID).updatedAt === "string", "registra fecha de actualización");
+assert.doesNotThrow(() => validateRecipe(store.getUserRecipe(USER_ID)));
+checks += 1;
+
+store.upsertUserRecipe({ ...userRecipe, title: "Mi receta editada" });
+ok(store.getUserRecipes().length === 1, "editar no duplica la receta");
+ok(store.getUserRecipe(USER_ID).title === "Mi receta editada", "actualiza el título");
+
+ok(JSON.parse(store.exportData()).userRecipes.length === 1, "el respaldo incluye recetas propias");
+
+store.startRecipe(USER_ID);
+store.setStars(USER_ID, 5);
+ok(Boolean(store.getProgress(USER_ID)), "una receta propia puede tener progreso");
+store.deleteUserRecipe(USER_ID);
+ok(store.getUserRecipes().length === 0, "elimina la receta propia");
+ok(store.getProgress(USER_ID) === null, "eliminar limpia el progreso");
+ok(store.getRating(USER_ID).stars === null, "eliminar limpia la valoración");
+
+store.upsertUserRecipe(userRecipe);
+const backupWithRecipe = store.exportData();
+store.resetAllData();
+const importedRecipes = store.importData(backupWithRecipe);
+ok(importedRecipes.userRecipesImported === 1, "importar reporta recetas propias");
+ok(store.getUserRecipes().length === 1, "importar restaura recetas propias");
+
+console.log(`✓ ${checks} comprobaciones de estado, progreso y recetas propias OK`);

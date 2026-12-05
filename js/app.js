@@ -1,5 +1,6 @@
 import { validateRecipes } from "./schema.js";
-import { getSettings } from "./store.js";
+import { getSettings, getUserRecipes } from "./store.js";
+import * as create from "./views/create.js";
 import * as guided from "./views/guided.js";
 import * as history from "./views/history.js";
 import * as library from "./views/library.js";
@@ -7,7 +8,29 @@ import * as recipe from "./views/recipe.js";
 import * as settings from "./views/settings.js";
 
 const view = document.getElementById("view");
+let bundledRecipes = [];
+let meta = null;
 let ctx = null;
+
+function buildContext() {
+  const all = [...bundledRecipes, ...getUserRecipes()];
+  const { valid, invalid } = validateRecipes(all);
+
+  if (invalid.length) {
+    console.warn(
+      `[DailyChef] ${invalid.length} receta(s) inválida(s) excluida(s):`,
+      invalid.map(({ recipe: item, error }) => `${item?.id ?? "sin-id"}: ${error.message}`),
+    );
+  }
+
+  ctx = {
+    recipes: valid,
+    byId: new Map(valid.map((item) => [item.id, item])),
+    meta,
+    refresh: buildContext,
+  };
+  return ctx;
+}
 
 function applyFontSize() {
   const { fontSize } = getSettings();
@@ -42,6 +65,8 @@ function route() {
     guided.render(view, ctx, param);
   } else if (section === "recipe" && param) {
     recipe.render(view, ctx, param);
+  } else if (section === "create") {
+    create.render(view, ctx, param);
   } else if (section === "history") {
     history.render(view, ctx);
   } else if (section === "settings") {
@@ -65,24 +90,13 @@ async function boot() {
     }
 
     const data = await recipesResponse.json();
-    const meta = metaResponse.ok ? await metaResponse.json() : null;
-    const { valid, invalid } = validateRecipes(data.recipes ?? []);
+    meta = metaResponse.ok ? await metaResponse.json() : null;
+    bundledRecipes = Array.isArray(data.recipes) ? data.recipes : [];
 
-    if (invalid.length) {
-      console.warn(
-        `[DailyChef] ${invalid.length} receta(s) inválida(s) excluida(s):`,
-        invalid.map(({ recipe, error }) => `${recipe?.id ?? "sin-id"}: ${error.message}`),
-      );
-    }
-    if (!valid.length) {
+    buildContext();
+    if (!ctx.recipes.length) {
       throw new Error("El recetario no contiene recetas válidas.");
     }
-
-    ctx = {
-      recipes: valid,
-      byId: new Map(valid.map((r) => [r.id, r])),
-      meta,
-    };
 
     if (!location.hash) {
       history.replaceState(null, "", "#/library");

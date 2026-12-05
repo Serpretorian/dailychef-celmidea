@@ -1,4 +1,5 @@
 import {
+  deleteUserRecipe,
   getProgress,
   getRating,
   returnToProgress,
@@ -6,12 +7,13 @@ import {
   setStars,
   startRecipe,
 } from "../store.js";
-import { difficultyLabel, esc, fmtMinutes, starRow } from "../ui.js";
+import { difficultyLabel, esc, fmtMinutes, starRow, toast } from "../ui.js";
 
 const SOURCE_KIND_LABEL = {
   original: "Fuente original",
   comunitaria: "Aporte comunitario",
   adaptada: "Adaptada a tu olla",
+  usuario: "Receta propia",
 };
 
 function formatDate(isoDate) {
@@ -66,8 +68,9 @@ export function render(container, ctx, recipeId) {
 
   const progress = getProgress(recipe.id);
   const isActive = progress && progress.status === "active";
+  const isMine = recipe.source.kind === "usuario";
   const rating = getRating(recipe.id);
-  const equipment = deriveEquipment(recipe);
+  const equipment = [...new Set([...(recipe.equipment ?? []), ...deriveEquipment(recipe)])];
 
   const ratingStats =
     rating.timesCooked > 0
@@ -115,6 +118,7 @@ export function render(container, ctx, recipeId) {
             <span class="meta-pill">⏱ ${esc(fmtMinutes(recipe.totalMinutes))}</span>
             <span class="meta-pill">${recipe.servings} ${recipe.servings === 1 ? "porción" : "porciones"}</span>
             <span class="meta-pill">${esc(difficultyLabel(recipe.difficulty))}</span>
+            ${isMine ? '<span class="meta-pill meta-pill--mine">Creada por ti</span>' : ""}
             ${recipe.risk ? `<span class="badge badge--risk">Atención de seguridad</span>` : ""}
           </div>
           <div class="rating-row" id="ratingRow">
@@ -138,6 +142,12 @@ export function render(container, ctx, recipeId) {
         ${
           isActive
             ? `<button type="button" class="btn btn--ghost btn--block" data-action="restart">Reiniciar receta</button>`
+            : ""
+        }
+        ${
+          isMine
+            ? `<a class="btn btn--ghost btn--block" href="#/create/${esc(recipe.id)}">Editar receta</a>
+               <button type="button" class="btn btn--danger btn--block" data-action="delete-recipe">Eliminar receta</button>`
             : ""
         }
       </div>
@@ -221,6 +231,20 @@ export function render(container, ctx, recipeId) {
       if (!window.confirm("¿Reiniciar esta receta desde el paso 1? Se pierde el avance guardado.")) return;
       startRecipe(recipe.id);
       location.hash = `#/recipe/${recipe.id}/cook`;
+    });
+  }
+
+  const deleteButton = container.querySelector('[data-action="delete-recipe"]');
+  if (deleteButton) {
+    deleteButton.addEventListener("click", () => {
+      const confirmed = window.confirm(
+        "¿Eliminar esta receta creada por ti? Se borran también su progreso y valoración. No se puede deshacer.",
+      );
+      if (!confirmed) return;
+      deleteUserRecipe(recipe.id);
+      if (typeof ctx.refresh === "function") ctx.refresh();
+      toast("Receta eliminada.");
+      location.hash = "#/library";
     });
   }
 

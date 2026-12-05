@@ -26,6 +26,7 @@ function downloadBackup() {
 export function render(container, ctx) {
   const settings = getSettings();
   const meta = ctx.meta ?? {};
+  const userCount = ctx.recipes.filter((recipe) => recipe.source.kind === "usuario").length;
   const compiled = meta.compiledAt
     ? new Date(`${meta.compiledAt}T12:00:00`).toLocaleDateString("es-CL", {
         day: "numeric",
@@ -73,7 +74,7 @@ export function render(container, ctx) {
         <div class="setting-row">
           <div class="setting-row__text">
             <span class="setting-row__title">Exportar mis datos</span>
-            <span class="setting-row__hint">Avanza recetas, valoraciones y notas en un archivo.</span>
+            <span class="setting-row__hint">Avanza recetas, valoraciones, notas y recetas propias.</span>
           </div>
           <button type="button" class="btn btn--ghost" id="exportButton">Exportar</button>
         </div>
@@ -91,7 +92,7 @@ export function render(container, ctx) {
         <div class="setting-row">
           <div class="setting-row__text">
             <span class="setting-row__title">Borrar todos mis datos</span>
-            <span class="setting-row__hint">Progreso, valoraciones y notas. No se puede deshacer.</span>
+            <span class="setting-row__hint">Progreso, valoraciones, notas y recetas creadas. No se puede deshacer.</span>
           </div>
           <button type="button" class="btn btn--danger" id="resetButton">Borrar</button>
         </div>
@@ -100,8 +101,8 @@ export function render(container, ctx) {
       <section class="panel">
         <div class="panel__head"><h2>Sobre esta app</h2></div>
         <div class="panel__body" style="display:flex;flex-direction:column;gap:6px;font-size:0.82rem;color:var(--muted)">
-          <span>DailyChef 1.0.0 · uso personal</span>
-          <span>${ctx.recipes.length} recetas · corpus actualizado el ${esc(compiled)}</span>
+          <span>DailyChef ${esc(meta.appVersion ?? "1.1.0")} · uso personal</span>
+          <span>${ctx.recipes.length} recetas en total${userCount ? ` · ${userCount} creadas por ti` : ""} · corpus actualizado el ${esc(compiled)}</span>
           <span>Midea Daily Food 5.7 L (MY-PC6007B) · 12 programas</span>
           <span>Tus datos se guardan solo en este dispositivo.</span>
         </div>
@@ -142,7 +143,12 @@ export function render(container, ctx) {
     try {
       const text = await file.text();
       const result = importData(text);
-      toast(`Respaldo importado: ${result.ratingsImported} valoraciones y ${result.progressImported} avances.`);
+      if (typeof ctx.refresh === "function") ctx.refresh();
+      toast(
+        `Respaldo importado: ${result.ratingsImported} valoraciones, ${result.progressImported} avances${
+          result.userRecipesImported ? ` y ${result.userRecipesImported} recetas propias` : ""
+        }.`,
+      );
       render(container, ctx);
     } catch (error) {
       toast(error.message || "No se pudo importar el archivo.");
