@@ -60,6 +60,9 @@ export const DIFFICULTIES = Object.freeze(["facil", "media", "dificil"]);
 
 export const RISKS = Object.freeze(["legumbres", "liquidos-espumosos"]);
 
+/** Confidence in the timings, used for the amber "estimada" warning. */
+export const CONFIDENCES = Object.freeze(["verificada", "estimada"]);
+
 export function isDeviceFunction(value) {
   return value == null || DEVICE.functions.includes(value) || DEVICE.actions.includes(value);
 }

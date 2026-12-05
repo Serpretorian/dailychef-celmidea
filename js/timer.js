@@ -165,9 +165,22 @@ export function subscribe(listener) {
 
 export function formatRemaining(ms) {
   const totalSeconds = Math.ceil(Math.max(0, ms) / 1000);
-  const minutes = Math.floor(totalSeconds / 60);
+  const hours = Math.floor(totalSeconds / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
   const seconds = totalSeconds % 60;
+
+  if (hours > 0) {
+    return `${hours}:${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+  }
   return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+}
+
+/** Formats a duration in minutes as a clock (e.g. 35 -> "35:00", 480 -> "8:00:00"). */
+export function formatClock(minutes) {
+  const total = Math.max(0, Math.round(Number(minutes) || 0));
+  const hours = Math.floor(total / 60);
+  const rest = total % 60;
+  return hours > 0 ? `${hours}:${String(rest).padStart(2, "0")}:00` : `${total}:00`;
 }
 
 /** Resume the ticker if the app loads with a timer already running. */

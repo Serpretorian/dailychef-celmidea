@@ -1,8 +1,8 @@
 {
   "app": "DailyChef",
-  "appVersion": "1.1.1",
-  "compiledAt": "2026-12-04",
-  "count": 49,
+  "appVersion": "1.2.0",
+  "compiledAt": "2026-12-05",
+  "count": 58,
   "sources": [
     {
       "name": "Adaptación de receta chilena para olla a presión eléctrica",
@@ -285,6 +285,21 @@
       "url": null,
       "recipes": [
         "salsa-de-tomate-basica"
+      ]
+    },
+    {
+      "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+      "url": null,
+      "recipes": [
+        "pollo-asado-a-la-olla",
+        "lomo-de-cerdo-asado",
+        "papas-asadas",
+        "carne-desmenuzada-a-coccion-lenta",
+        "pollo-a-la-coccion-lenta-con-limon",
+        "porotos-a-la-barbacoa",
+        "guiso-de-verduras",
+        "ratatouille",
+        "verduras-al-curry"
       ]
     }
   ]

@@ -72,6 +72,9 @@ function cardHTML(recipe) {
   if (isMine) {
     badges.push('<span class="badge badge--mine">Mía</span>');
   }
+  if (recipe.confidence === "estimada") {
+    badges.push('<span class="badge badge--estimate">Estimada</span>');
+  }
   if (!isMine && rating.timesCooked > 0) {
     badges.push(`<span class="badge badge--done">Preparada${rating.timesCooked > 1 ? ` ×${rating.timesCooked}` : ""}</span>`);
   }

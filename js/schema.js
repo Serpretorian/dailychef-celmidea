@@ -5,6 +5,7 @@
 
 import {
   CATEGORIES,
+  CONFIDENCES,
   DEVICE,
   DIFFICULTIES,
   RISKS,
@@ -50,6 +51,10 @@ export function validateRecipe(recipe) {
   const risk = recipe.risk ?? null;
   if (risk !== null && !RISKS.includes(risk)) {
     fail(recipe, `risk inválido (${risk}).`);
+  }
+
+  if (recipe.confidence != null && !CONFIDENCES.includes(recipe.confidence)) {
+    fail(recipe, `confidence inválida (${recipe.confidence}).`);
   }
 
   if (!isPlainObject(recipe.source)) {

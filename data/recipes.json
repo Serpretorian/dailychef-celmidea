@@ -6645,6 +6645,1257 @@
         "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
       ],
       "image": null
+    },
+    {
+      "id": "pollo-asado-a-la-olla",
+      "title": "Pollo asado a la olla",
+      "category": "Aves",
+      "servings": 6,
+      "difficulty": "media",
+      "totalMinutes": 80,
+      "tags": [
+        "asado",
+        "domingo",
+        "pollo"
+      ],
+      "risk": null,
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pollo entero de 1,8 kg"
+        },
+        {
+          "group": "Pollo",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "mantequilla"
+        },
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "limón"
+        },
+        {
+          "group": "Pollo",
+          "qty": "4",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "paprika"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "tomillo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en rodajas"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "zanahorias en trozos"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "caldo de pollo"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Frota el pollo con la mantequilla, el ajo picado, la paprika, el tomillo, la sal y la pimienta. Coloca el limón partido dentro del pollo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Seca bien la piel para que tome mejor los aliños.",
+          "timer": false
+        },
+        {
+          "text": "Pon la cebolla y las zanahorias en el fondo de la olla, acomoda el pollo con la pechuga hacia arriba y agrega el caldo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing», presiona «Asar» y elige nivel «A Punto».",
+          "device": {
+            "function": "Asar",
+            "timeMinutes": 35,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": "El pollo debe quedar con la pechuga hacia arriba para que se cocine parejo.",
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural durante 10 minutos.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Pasa la válvula a «Venting», abre la tapa y retira el pollo.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Si quieres la piel dorada, dora el pollo 5 minutos en «Saltear» con la tapa abierta, girándolo una vez.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Vigílalo: la piel se dora rápido.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez.",
+        "Si el pollo es más grande de 2 kg, agrega 5 minutos a la cocción."
+      ],
+      "image": null
+    },
+    {
+      "id": "lomo-de-cerdo-asado",
+      "title": "Lomo de cerdo asado",
+      "category": "Carnes",
+      "servings": 6,
+      "difficulty": "media",
+      "totalMinutes": 85,
+      "tags": [
+        "asado",
+        "cerdo",
+        "domingo"
+      ],
+      "risk": null,
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Carne",
+          "qty": "1,2",
+          "unit": "kg",
+          "item": "lomo de cerdo"
+        },
+        {
+          "group": "Carne",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "mostaza"
+        },
+        {
+          "group": "Carne",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "miel"
+        },
+        {
+          "group": "Carne",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "ramita",
+          "item": "romero"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en rodajas"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "caldo de carne"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Mezcla la mostaza, la miel, el ajo picado, el romero, la sal y la pimienta. Unta el lomo por todos lados.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Déjalo reposar 15 minutos si tienes tiempo.",
+          "timer": false
+        },
+        {
+          "text": "Pon la cebolla en el fondo, acomoda el lomo encima y agrega el caldo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Asar» en nivel «A Punto».",
+          "device": {
+            "function": "Asar",
+            "timeMinutes": 40,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 10 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Retira el lomo, corta en rodajas y reduce los jugos 4 minutos en «Saltear».",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 4,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Si la salsa espesa demasiado, agrega un poco de agua caliente.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez."
+      ],
+      "image": null
+    },
+    {
+      "id": "papas-asadas",
+      "title": "Papas asadas",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 40,
+      "tags": [
+        "guarnicion",
+        "papas",
+        "asado"
+      ],
+      "risk": null,
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "kg",
+          "item": "papas en gajos"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "aceite"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "paprika"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "romero"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "caldo o agua"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Mezcla las papas con el aceite, la paprika, el romero, la sal y la pimienta.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Corta los gajos de tamaño parecido para que se cocinen juntos.",
+          "timer": false
+        },
+        {
+          "text": "Pon las papas en la olla y agrega el caldo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Asar» en nivel «A Punto».",
+          "device": {
+            "function": "Asar",
+            "timeMinutes": 15,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Para dorarlas más, cocina 5 minutos en «Saltear» con la tapa abierta, moviéndolas.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez."
+      ],
+      "image": null
+    },
+    {
+      "id": "carne-desmenuzada-a-coccion-lenta",
+      "title": "Carne desmenuzada a cocción lenta",
+      "category": "Carnes",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 510,
+      "tags": [
+        "coccion lenta",
+        "para tacos",
+        "semanal"
+      ],
+      "risk": null,
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Carne",
+          "qty": "1,5",
+          "unit": "kg",
+          "item": "plate o tapapecho"
+        },
+        {
+          "group": "Carne",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "cebollas en cuartos"
+        },
+        {
+          "group": "Base",
+          "qty": "4",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "caldo de carne"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "concentrado de tomate"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "comino"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "orégano"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y dora la carne por todos lados.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 10,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la cebolla, el ajo, el concentrado de tomate, el comino, el orégano y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Cocción Lenta» y deja cocinar 8 horas.",
+          "device": {
+            "function": "Cocción Lenta",
+            "timeMinutes": 480,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "La olla controla el tiempo; no necesitas usar el temporizador de la app.",
+          "timer": false
+        },
+        {
+          "text": "Al terminar, libera la presión en «Venting» y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Desmenuza la carne con dos tenedores y mézclala con su jugo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Queda ideal para tacos, sándwiches o encima de papas.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez.",
+        "La cocción lenta de 8 horas equivale al programa por defecto; si tu olla permite menos, prueba con 6 horas."
+      ],
+      "image": null
+    },
+    {
+      "id": "pollo-a-la-coccion-lenta-con-limon",
+      "title": "Pollo a la cocción lenta con limón",
+      "category": "Aves",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 390,
+      "tags": [
+        "coccion lenta",
+        "pollo",
+        "limon"
+      ],
+      "risk": null,
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "kg",
+          "item": "trutros de pollo"
+        },
+        {
+          "group": "Pollo",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "limones"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en rodajas"
+        },
+        {
+          "group": "Base",
+          "qty": "4",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "caldo de pollo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "ramita",
+          "item": "tomillo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y aceite"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y dora los trutros con sal y pimienta.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 8,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la cebolla, el ajo, el jugo de los limones, el tomillo y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Cocción Lenta» y cocina 6 horas.",
+          "device": {
+            "function": "Cocción Lenta",
+            "timeMinutes": 360,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "La olla controla el tiempo; el temporizador de la app no es necesario.",
+          "timer": false
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y retira el pollo.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Reduce los jugos 5 minutos en «Saltear» y sírvelos sobre el pollo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez."
+      ],
+      "image": null
+    },
+    {
+      "id": "porotos-a-la-barbacoa",
+      "title": "Porotos a la barbacoa",
+      "category": "Legumbres",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 510,
+      "tags": [
+        "coccion lenta",
+        "legumbres",
+        "barbacoa"
+      ],
+      "risk": "legumbres",
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Legumbres",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "porotos negros remojados 8 horas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "3",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "taza",
+          "item": "salsa barbecue"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "concentrado de tomate"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "mostaza"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "pimentón dulce"
+        },
+        {
+          "group": "Líquido",
+          "qty": "6",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y aceite"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla y el ajo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "No llenes más de la mitad de la olla: las legumbres hacen espuma.",
+          "timer": false
+        },
+        {
+          "text": "Agrega los porotos escurridos, la salsa barbecue, el concentrado de tomate, la mostaza, el pimentón y el agua. Cierra con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Cocción Lenta» y cocina 8 horas.",
+          "device": {
+            "function": "Cocción Lenta",
+            "timeMinutes": 480,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "La olla controla el tiempo; el temporizador de la app no es necesario.",
+          "timer": false
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 10 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa, agrega sal y cocina 5 minutos en «Saltear» para espesar.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez.",
+        "Si los porotos no estuvieron en remojo, la cocción lenta puede necesitar más tiempo."
+      ],
+      "image": null
+    },
+    {
+      "id": "guiso-de-verduras",
+      "title": "Guiso de verduras",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 35,
+      "tags": [
+        "vegetariano",
+        "guiso",
+        "semanal"
+      ],
+      "risk": null,
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "zanahorias en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "papas en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "zapallo en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "porotos verdes"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "arvejas"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "litro",
+          "item": "caldo de verduras"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y pimentón"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla, el ajo y el pimentón.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el resto de las verduras y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Verduras» en nivel «A Punto» y cocina.",
+          "device": {
+            "function": "Verduras",
+            "timeMinutes": 12,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y ajusta la sal.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Si quieres el caldo más espeso, reduce 4 minutos en «Saltear».",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez."
+      ],
+      "image": null
+    },
+    {
+      "id": "ratatouille",
+      "title": "Ratatouille",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 45,
+      "tags": [
+        "frances",
+        "vegetariano",
+        "verduras"
+      ],
+      "risk": null,
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "berenjena en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zucchini en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "pimientos en tiras"
+        },
+        {
+          "group": "Verduras",
+          "qty": "3",
+          "unit": "unidades",
+          "item": "tomates en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en plumas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "3",
+          "unit": "cucharadas",
+          "item": "aceite de oliva"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "tomillo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "hoja",
+          "item": "laurel"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla y el ajo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la berenjena, el zucchini y los pimientos; mezcla. Incorpora los tomates, el tomillo y el laurel.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 3,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "No hace falta revolver de más: las capas mantienen la textura.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Verduras» en nivel «A Punto».",
+          "device": {
+            "function": "Verduras",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y deja reposar 5 minutos.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Prueba y ajusta la sal. Sirve tibio o frío, con pan o como guarnición.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez."
+      ],
+      "image": null
+    },
+    {
+      "id": "verduras-al-curry",
+      "title": "Verduras al curry",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 30,
+      "tags": [
+        "vegetariano",
+        "curry",
+        "rapido"
+      ],
+      "risk": null,
+      "confidence": "estimada",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación estimada para Midea Daily Food 5.7 L",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "coliflor en ramilletes"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "zanahorias en rodajas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "papas en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "arvejas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "curry en polvo"
+        },
+        {
+          "group": "Salsa",
+          "qty": "400",
+          "unit": "ml",
+          "item": "leche de coco"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "caldo de verduras"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, aceite y cilantro"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla con el curry hasta que aromen.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Tostar el curry un minuto potencia su sabor.",
+          "timer": false
+        },
+        {
+          "text": "Agrega las verduras, la leche de coco y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Verduras» en nivel «A Punto» y cocina.",
+          "device": {
+            "function": "Verduras",
+            "timeMinutes": 8,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega sal y cilantro.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Sirve con arroz basmati o blanco.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta estimada para el panel chileno: los tiempos no fueron verificados en la olla. Ajusta la primera vez."
+      ],
+      "image": null
     }
   ]
 }

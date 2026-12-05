@@ -568,6 +568,35 @@ p {
   border: 1px solid rgba(99, 209, 158, 0.38);
 }
 
+.badge--estimate {
+  background: rgba(255, 176, 58, 0.13);
+  color: #ffb43a;
+  border: 1px solid rgba(255, 176, 58, 0.42);
+}
+
+.estimate-note {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 176, 58, 0.38);
+  background: rgba(255, 176, 58, 0.08);
+  color: #ffd28e;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.estimate-note strong {
+  color: #ffb43a;
+}
+
+.meta-pill--estimate {
+  color: #ffb43a;
+  border-color: rgba(255, 176, 58, 0.4);
+  background: rgba(255, 176, 58, 0.1);
+}
+
 .card__badges {
   display: flex;
   flex-direction: column;

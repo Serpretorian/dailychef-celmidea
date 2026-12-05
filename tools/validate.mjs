@@ -48,4 +48,5 @@ for (const category of CATEGORIES) {
 
 const risks = valid.filter((recipe) => recipe.risk).length;
 const adapted = valid.filter((recipe) => recipe.source.kind === "adaptada").length;
-console.log(`  Riesgos marcados: ${risks} · Adaptadas: ${adapted}`);
+const estimated = valid.filter((recipe) => recipe.confidence === "estimada").length;
+console.log(`  Riesgos marcados: ${risks} · Adaptadas: ${adapted} · Estimadas: ${estimated}`);

@@ -119,6 +119,7 @@ export function render(container, ctx, recipeId) {
             <span class="meta-pill">${recipe.servings} ${recipe.servings === 1 ? "porción" : "porciones"}</span>
             <span class="meta-pill">${esc(difficultyLabel(recipe.difficulty))}</span>
             ${isMine ? '<span class="meta-pill meta-pill--mine">Creada por ti</span>' : ""}
+            ${recipe.confidence === "estimada" ? '<span class="meta-pill meta-pill--estimate">Tiempos estimados</span>' : ""}
             ${recipe.risk ? `<span class="badge badge--risk">Atención de seguridad</span>` : ""}
           </div>
           <div class="rating-row" id="ratingRow">
@@ -151,6 +152,14 @@ export function render(container, ctx, recipeId) {
             : ""
         }
       </div>
+
+      ${
+        recipe.confidence === "estimada"
+          ? `<div class="estimate-note">
+               <strong>Receta estimada.</strong>&nbsp;Los tiempos no fueron verificados en la olla. Ajusta la primera vez que la prepares.
+             </div>`
+          : ""
+      }
 
       ${
         recipe.risk

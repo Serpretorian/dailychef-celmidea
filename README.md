@@ -5,8 +5,11 @@ multicooker **Midea Daily Food 5.7 L (MY-PC6007B)**. Replica la experiencia de
 cocina guiada de las Thermomix: recetas paso a paso, con los botones reales del
 panel, memoria de progreso y valoración personal.
 
-- **49 recetas** normalizadas al panel chileno, en 10 categorías, más las que
+- **58 recetas** normalizadas al panel chileno, en 10 categorías, más las que
   crees tú con el formulario integrado.
+- Las recetas nuevas de **Asar, Cocción Lenta y Verduras** llevan el sello
+  ámbar **«Estimada»**: son plausibles, pero sus tiempos no están verificados
+  en la olla.
 - Funciona **100 % sin internet** después de la primera carga.
 - Sin cuentas, sin backend, sin analítica: los datos viven en el teléfono.
 - Probada con auditoría Lighthouse: 100 en accesibilidad, buenas prácticas y SEO.
@@ -17,6 +20,7 @@ panel, memoria de progreso y valoración personal.
 |---|---|
 | Biblioteca | Buscador por receta/ingrediente (sin acentos), filtros por categoría, dificultad y estado. |
 | Recetas propias | Formulario para crear y editar recetas: ingredientes con medidas, equipo, notas, pasos con función/tiempo/tapa/válvula/nivel, tips y temporizador. Se marcan en verde como «Mía» y entran al respaldo. |
+| Confianza | Las recetas no verificadas en la olla muestran un sello ámbar «Estimada» en la biblioteca, el detalle y el modo guiado. |
 | Ingredientes | Lista agrupada para preparar todo antes de encender la olla. |
 | Modo guiado | Un paso por pantalla, chips de función/tiempo/válvula/nivel/tapa, tips. |
 | Memoria | «Siguiente» avanza; «Atrás» revisa sin perder el avance real; «Volver a donde quedé» retoma. Sobrevive cerrar la app. |
@@ -55,6 +59,29 @@ Pestaña **Crear** (o el botón «Editar receta» en las que ya son tuyas):
 
 > Las recetas propias se guardan en el almacenamiento del navegador. Si alguna
 > vez borras los datos del sitio, restáuralas desde un respaldo exportado.
+
+## Actualizaciones
+
+No hace falta reinstalar ni volver a descargar la app:
+
+1. Abrila con internet. El service worker detecta la versión nueva y la
+   descarga en segundo plano.
+2. Cerrá y volvé a abrir (o recargá una vez). La pestaña que quedó abierta
+   sigue con el código anterior hasta que se recarga.
+3. Sin internet, la app sigue funcionando con la versión cacheada; se
+   actualiza la próxima vez que la abras con conexión.
+
+El ícono, la URL instalada, el progreso, las estrellas y tus recetas propias
+se conservan. Si alguna vez ves algo desactualizado, cerrá la app por
+completo (quítala de recientes) y volvé a abrirla.
+
+## Recetas estimadas
+
+Las recetas marcadas con **«Estimada»** (sello ámbar) se armaron a partir de
+recetas equivalentes de ollas a presión, pero no se probaron en la Daily Food
+5.7 L. Los tiempos son razonables, no definitivos: la app te avisa en el
+detalle y al entrar al modo guiado. Ajustá la primera vez y, si queda bien,
+anotá el cambio en «Mi nota personal».
 
 ## Desarrollo local
 
@@ -138,7 +165,7 @@ js/timer.js             temporizador global persistente
 js/ui.js                helpers de presentación
 js/app.js               router hash + arranque
 js/views/               library, recipe, guided, create, history, settings
-data/recipes.json       49 recetas incluidas
+data/recipes.json       58 recetas incluidas
 data/recipes.meta.json  fuentes y fecha de compilación
 tools/                  validación, tests e íconos (solo desarrollo)
 PLAN.md                 decisiones de producto y arquitectura

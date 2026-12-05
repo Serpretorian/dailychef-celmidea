@@ -12,6 +12,7 @@ import {
   startRecipe,
 } from "../store.js";
 import {
+  formatClock,
   formatRemaining,
   getTimerState,
   isTimerFor,
@@ -87,7 +88,7 @@ function timerInnerHTML(recipeId, stepIndex, step) {
   return `
     <div class="timer-box__row">
       <span class="timer-box__label">Temporizador del paso</span>
-      <span class="timer-display">${minutes}:00</span>
+      <span class="timer-display">${formatClock(minutes)}</span>
     </div>
     <button type="button" class="btn btn--primary" data-action="start-timer">
       Iniciar temporizador (${minutes} min)
@@ -258,6 +259,14 @@ export function render(container, ctx, recipeId) {
             <div class="progressbar__fill" style="width:${percent}%"></div>
           </div>
         </div>
+
+        ${
+          recipe.confidence === "estimada"
+            ? `<div class="estimate-note">
+                 <strong>Receta estimada.</strong>&nbsp;Los tiempos no están verificados en la olla; ajústalos la primera vez.
+               </div>`
+            : ""
+        }
 
         ${
           reviewing
