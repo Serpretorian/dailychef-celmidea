@@ -30,8 +30,7 @@ panel, memoria de progreso y valoración personal.
 La app necesita **una sola conexión inicial** para instalarse. Después funciona
 para siempre sin internet.
 
-1. Abrir la URL publicada en **Chrome** (por ejemplo,
-   `https://<usuario>.github.io/dailychef/`).
+1. Abrir **https://serpretorian.github.io/dailychef-celmidea/** en **Chrome**.
 2. Menú ⋮ → **«Añadir a pantalla de inicio»**.
 3. Abrir desde el ícono: se ve como una app propia, en pantalla completa.
 4. Probar en **modo avión**: biblioteca, recetas y modo guiado deben funcionar.
