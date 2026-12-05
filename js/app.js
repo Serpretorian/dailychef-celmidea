@@ -2,7 +2,7 @@ import { validateRecipes } from "./schema.js";
 import { getSettings, getUserRecipes } from "./store.js";
 import * as create from "./views/create.js";
 import * as guided from "./views/guided.js";
-import * as history from "./views/history.js";
+import * as historyView from "./views/history.js";
 import * as library from "./views/library.js";
 import * as recipe from "./views/recipe.js";
 import * as settings from "./views/settings.js";
@@ -68,7 +68,7 @@ function route() {
   } else if (section === "create") {
     create.render(view, ctx, param);
   } else if (section === "history") {
-    history.render(view, ctx);
+    historyView.render(view, ctx);
   } else if (section === "settings") {
     settings.render(view, ctx);
   } else {
@@ -99,7 +99,7 @@ async function boot() {
     }
 
     if (!location.hash) {
-      history.replaceState(null, "", "#/library");
+      window.history.replaceState(null, "", "#/library");
     }
 
     window.addEventListener("hashchange", route);
