@@ -1,0 +1,13 @@
+{
+  "name": "dailychef",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Recetas guiadas paso a paso para la olla Midea Daily Food 5.7 L. PWA offline para uso personal.",
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "test": "node tools/test-store.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}

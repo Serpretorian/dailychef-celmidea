@@ -1,0 +1,291 @@
+{
+  "app": "DailyChef",
+  "appVersion": "1.0.0",
+  "compiledAt": "2026-12-04",
+  "count": 49,
+  "sources": [
+    {
+      "name": "Adaptación de receta chilena para olla a presión eléctrica",
+      "url": null,
+      "recipes": [
+        "carne-mechada"
+      ]
+    },
+    {
+      "name": "Adaptación de receta de estofado para olla a presión",
+      "url": null,
+      "recipes": [
+        "estofado-de-vacuno"
+      ]
+    },
+    {
+      "name": "Adaptación de costillas a la barbecue para olla a presión",
+      "url": null,
+      "recipes": [
+        "costillas-de-cerdo-bbq"
+      ]
+    },
+    {
+      "name": "Adaptación de cerdo agridulce para olla a presión",
+      "url": null,
+      "recipes": [
+        "cerdo-agridulce"
+      ]
+    },
+    {
+      "name": "Recetario oficial Midea (Brasil, adaptado al panel chileno)",
+      "url": "https://studylib.net/doc/27737830/11677-livro-de-receitas---panela-de-pressa--o-ele--trica-...",
+      "recipes": [
+        "pernil-desmenuzado",
+        "arroz-blanco",
+        "arroz-integral",
+        "porotos-negros",
+        "queque-de-zanahoria"
+      ]
+    },
+    {
+      "name": "Ebook oficial Midea Brasil (adaptado al panel chileno)",
+      "url": "https://www.midea.com/content/dam/midea-aem/br/portateis/fritadeiras-el%C3%A9tricas/multi-cookfryer-midea/ebook_multicooker_midea_A_v5-compactado.pdf",
+      "recipes": [
+        "ossobuco",
+        "sobrecoxas-a-la-naranja",
+        "moqueca-de-pescado",
+        "sopa-de-cebolla",
+        "risotto-de-champinones"
+      ]
+    },
+    {
+      "name": "Adaptación de albóndigas para olla a presión",
+      "url": null,
+      "recipes": [
+        "albondigas-al-tomate"
+      ]
+    },
+    {
+      "name": "Adaptación de pollo arvejado para olla a presión",
+      "url": null,
+      "recipes": [
+        "pollo-arvejado"
+      ]
+    },
+    {
+      "name": "Adaptación de pollo al curry para olla a presión",
+      "url": null,
+      "recipes": [
+        "pollo-al-curry"
+      ]
+    },
+    {
+      "name": "Adaptación de pollo entero para olla a presión",
+      "url": null,
+      "recipes": [
+        "pollo-entero-al-limon"
+      ]
+    },
+    {
+      "name": "Adaptación de pechugas a la mostaza para olla a presión",
+      "url": null,
+      "recipes": [
+        "pechugas-a-la-mostaza"
+      ]
+    },
+    {
+      "name": "Adaptación de salmón al vapor para olla multicooker",
+      "url": null,
+      "recipes": [
+        "salmon-al-vapor-con-verduras"
+      ]
+    },
+    {
+      "name": "Adaptación de merluza al vapor para olla multicooker",
+      "url": null,
+      "recipes": [
+        "merluza-al-limon"
+      ]
+    },
+    {
+      "name": "Adaptación de camarones al ajillo para olla multicooker",
+      "url": null,
+      "recipes": [
+        "camarones-al-ajillo"
+      ]
+    },
+    {
+      "name": "TrendTIC (receta para la Midea Daily Food)",
+      "url": "https://www.trendtic.cl/2023/05/aprende-a-cocinar-estos-ricos-platos-calientes-para-pasar-el-frio-en-tu-olla-multicoccion%ef%bb%bf/",
+      "recipes": [
+        "cazuela-de-vacuno",
+        "sopa-de-carne-y-verduras",
+        "charquican-vegetariano"
+      ]
+    },
+    {
+      "name": "Adaptación de crema de zapallo para olla a presión",
+      "url": null,
+      "recipes": [
+        "crema-de-zapallo"
+      ]
+    },
+    {
+      "name": "Adaptación de caldo de pollo para olla a presión",
+      "url": null,
+      "recipes": [
+        "caldo-de-pollo"
+      ]
+    },
+    {
+      "name": "Adaptación de sopa de verduras para olla a presión",
+      "url": null,
+      "recipes": [
+        "sopa-de-verduras"
+      ]
+    },
+    {
+      "name": "Adaptación de arroz con pollo para olla a presión",
+      "url": null,
+      "recipes": [
+        "arroz-con-pollo"
+      ]
+    },
+    {
+      "name": "Adaptación de arroz primavera para olla a presión",
+      "url": null,
+      "recipes": [
+        "arroz-primavera"
+      ]
+    },
+    {
+      "name": "Adaptación de lentejas guisadas para olla a presión",
+      "url": null,
+      "recipes": [
+        "lentejas-guisadas"
+      ]
+    },
+    {
+      "name": "Adaptación de porotos granados para olla a presión",
+      "url": null,
+      "recipes": [
+        "porotos-granados"
+      ]
+    },
+    {
+      "name": "Adaptación de garbanzos al curry para olla a presión",
+      "url": null,
+      "recipes": [
+        "garbanzos-al-curry"
+      ]
+    },
+    {
+      "name": "Adaptación de crema de arvejas para olla a presión",
+      "url": null,
+      "recipes": [
+        "crema-de-arvejas"
+      ]
+    },
+    {
+      "name": "Blog Midea México (receta para olla de presión)",
+      "url": "https://www.midea.com/mx/blog/ver-todas/recetas/como-hacer-macarrones-con-queso-2025-jan-27",
+      "recipes": [
+        "macarrones-con-queso"
+      ]
+    },
+    {
+      "name": "Adaptación de pasta boloñesa para olla a presión",
+      "url": null,
+      "recipes": [
+        "pasta-con-salsa-bolonesa"
+      ]
+    },
+    {
+      "name": "Adaptación de tallarines Alfredo para olla a presión",
+      "url": null,
+      "recipes": [
+        "tallarines-al-alfredo"
+      ]
+    },
+    {
+      "name": "Adaptación de papas al vapor para olla multicooker",
+      "url": null,
+      "recipes": [
+        "papas-al-vapor"
+      ]
+    },
+    {
+      "name": "Adaptación de verduras al vapor para olla multicooker",
+      "url": null,
+      "recipes": [
+        "verduras-al-vapor"
+      ]
+    },
+    {
+      "name": "Adaptación de puré de papas para olla multicooker",
+      "url": null,
+      "recipes": [
+        "pure-de-papas"
+      ]
+    },
+    {
+      "name": "Adaptación de choclo al vapor para olla multicooker",
+      "url": null,
+      "recipes": [
+        "choclo-cocido"
+      ]
+    },
+    {
+      "name": "Adaptación de arroz con leche para olla a presión",
+      "url": null,
+      "recipes": [
+        "arroz-con-leche"
+      ]
+    },
+    {
+      "name": "Adaptación de flan al baño maría para olla a presión",
+      "url": null,
+      "recipes": [
+        "flan-de-vainilla"
+      ]
+    },
+    {
+      "name": "Adaptación de compota de manzana para olla a presión",
+      "url": null,
+      "recipes": [
+        "compota-de-manzana"
+      ]
+    },
+    {
+      "name": "Adaptación de peras al vino para olla a presión",
+      "url": null,
+      "recipes": [
+        "peras-al-vino"
+      ]
+    },
+    {
+      "name": "Adaptación de avena para olla a presión",
+      "url": null,
+      "recipes": [
+        "avena-con-manzana"
+      ]
+    },
+    {
+      "name": "Adaptación de huevos duros al vapor para olla multicooker",
+      "url": null,
+      "recipes": [
+        "huevos-duros"
+      ]
+    },
+    {
+      "name": "Adaptación de mote con huesillo para olla a presión",
+      "url": null,
+      "recipes": [
+        "mote-con-huesillo"
+      ]
+    },
+    {
+      "name": "Adaptación de salsa de tomate para olla a presión",
+      "url": null,
+      "recipes": [
+        "salsa-de-tomate-basica"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6650 @@
+{
+  "recipes": [
+    {
+      "id": "carne-mechada",
+      "title": "Carne mechada",
+      "category": "Carnes",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 70,
+      "tags": [
+        "clasico",
+        "semanal",
+        "para sandwich"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de receta chilena para olla a presión eléctrica",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Carne",
+          "qty": "1,2",
+          "unit": "kg",
+          "item": "tapapecho o plate en trozos grandes"
+        },
+        {
+          "group": "Carne",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "cebollas en cuartos"
+        },
+        {
+          "group": "Aliños",
+          "qty": "3",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en trozos"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "hojas",
+          "item": "laurel"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "ají de color"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "orégano"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "caldo de carne o agua"
+        },
+        {
+          "group": "Líquido",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Precalienta la olla con el aceite en «Saltear» y dora la carne por todos lados.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 10,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Sellar la carne crea una capa dorada que da más sabor al jugo.",
+          "timer": false
+        },
+        {
+          "text": "Agrega las cebollas, el ajo, la zanahoria y los aliños. Vierte el caldo, cierra la tapa y deja la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "El líquido debe cubrir apenas la base; la carne se cocina con su propio jugo.",
+          "timer": false
+        },
+        {
+          "text": "Presiona «Carne», elige nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Carne",
+            "timeMinutes": 45,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Al escuchar el bip, la olla pasa a «Mantener Caliente». Mueve la válvula a «Venting» y espera que salga todo el vapor.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Abre la tapa alejando la cara y las manos del vapor.",
+          "timer": false
+        },
+        {
+          "text": "Retira la carne y desmenúzala con dos tenedores. Devuélvela a la olla con un poco de su jugo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "estofado-de-vacuno",
+      "title": "Estofado de vacuno",
+      "category": "Carnes",
+      "servings": 6,
+      "difficulty": "media",
+      "totalMinutes": 85,
+      "tags": [
+        "guiso",
+        "invierno",
+        "casero"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de receta de estofado para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Carne",
+          "qty": "1",
+          "unit": "kg",
+          "item": "carne de vacuno para guiso en cubos"
+        },
+        {
+          "group": "Carne",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "aceite"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "cebollas picadas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "zanahorias en rodajas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "300",
+          "unit": "g",
+          "item": "papas en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento rojo en tiras"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "concentrado de tomate"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "hojas",
+          "item": "laurel"
+        },
+        {
+          "group": "Líquido",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "caldo de carne"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "vino tinto (opcional)"
+        },
+        {
+          "group": "Líquido",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "En «Saltear», dora la carne en tandas con el aceite. Agrega la cebolla, el ajo y el pimiento y cocina unos minutos.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 12,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "No llenes la olla de carne a la vez: se cocina al vapor en lugar de dorarse.",
+          "timer": false
+        },
+        {
+          "text": "Incorpora el concentrado de tomate, el laurel, el caldo y el vino. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Carne» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Carne",
+            "timeMinutes": 35,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Agrega las zanahorias y las papas, vuelve a cerrar y cocina 10 minutos más en «Mi Receta».",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": "Si prefieres las verduras firmes, usa 8 minutos.",
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y ajusta la sal. Sirve caliente con el jugo.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "costillas-de-cerdo-bbq",
+      "title": "Costillas de cerdo BBQ",
+      "category": "Carnes",
+      "servings": 6,
+      "difficulty": "media",
+      "totalMinutes": 65,
+      "tags": [
+        "parrilla",
+        "fin de semana",
+        "cerdo"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de costillas a la barbecue para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Costillas",
+          "qty": "1,5",
+          "unit": "kg",
+          "item": "costillas de cerdo"
+        },
+        {
+          "group": "Costillas",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "sal"
+        },
+        {
+          "group": "Costillas",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "pimienta"
+        },
+        {
+          "group": "Costillas",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "paprika ahumada"
+        },
+        {
+          "group": "Cocción",
+          "qty": "1",
+          "unit": "taza",
+          "item": "salsa barbecue"
+        },
+        {
+          "group": "Cocción",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Cocción",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en rodajas"
+        },
+        {
+          "group": "Cocción",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Mezcla la sal, la pimienta y la paprika y frota las costillas por ambos lados.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Deja reposar 10 minutos si tienes tiempo; toma más sabor.",
+          "timer": false
+        },
+        {
+          "text": "Pon la cebolla y el ajo en el fondo, acomoda las costillas y agrega el agua. Cierra con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "Las costillas van enroscadas o en dos capas, sin apretar.",
+          "timer": false
+        },
+        {
+          "text": "Presiona «Carne» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Carne",
+            "timeMinutes": 30,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Pincela las costillas con salsa barbecue y dóralas en «Saltear» con la tapa abierta, dándolas vuelta una vez.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 8,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "La salsa se carameliza rápido; no las dejes sin vigilar.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "cerdo-agridulce",
+      "title": "Cerdo agridulce",
+      "category": "Carnes",
+      "servings": 6,
+      "difficulty": "media",
+      "totalMinutes": 45,
+      "tags": [
+        "asiatico",
+        "cerdo",
+        "rapido"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de cerdo agridulce para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Cerdo",
+          "qty": "800",
+          "unit": "g",
+          "item": "lomo de cerdo en cubos"
+        },
+        {
+          "group": "Cerdo",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento rojo en trozos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento verde en trozos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en gajos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "200",
+          "unit": "g",
+          "item": "piña en trozos con su jugo"
+        },
+        {
+          "group": "Salsa",
+          "qty": "3",
+          "unit": "cucharadas",
+          "item": "salsa de soya"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "vinagre de arroz o blanco"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "azúcar"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "jengibre rallado"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo picado"
+        },
+        {
+          "group": "Espesar",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "maicena disuelta en 2 cucharadas de agua"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y dora el cerdo por todos lados.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 8,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega los pimientos, la cebolla, la piña y todos los ingredientes de la salsa. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Carne» en nivel «Suave» y cocina bajo presión.",
+          "device": {
+            "function": "Carne",
+            "timeMinutes": 15,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "Suave"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega la maicena disuelta.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cocina en «Saltear» removiendo hasta que la salsa espese.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 3,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Sirve con arroz blanco.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "pernil-desmenuzado",
+      "title": "Pernil de cerdo desmenuzado",
+      "category": "Carnes",
+      "servings": 8,
+      "difficulty": "facil",
+      "totalMinutes": 95,
+      "tags": [
+        "para tacos",
+        "fiesta",
+        "cerdo"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Recetario oficial Midea (Brasil, adaptado al panel chileno)",
+        "url": "https://studylib.net/doc/27737830/11677-livro-de-receitas---panela-de-pressa--o-ele--trica-..."
+      },
+      "ingredients": [
+        {
+          "group": "Pernil",
+          "qty": "2",
+          "unit": "kg",
+          "item": "pernil o paleta de cerdo"
+        },
+        {
+          "group": "Pernil",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "cebollas en cuartos"
+        },
+        {
+          "group": "Pernil",
+          "qty": "4",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "jugo de naranja"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "hojas",
+          "item": "laurel"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "comino"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Pon la cebolla, el ajo, el pernil, el jugo de naranja, el agua y los aliños en la olla.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Si el pernil no cabe entero, córtalo en dos trozos.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Carne» en nivel «A Punto».",
+          "device": {
+            "function": "Carne",
+            "timeMinutes": 60,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural durante 10 minutos.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "La liberación natural mantiene la carne jugosa.",
+          "timer": true
+        },
+        {
+          "text": "Mueve la válvula a «Venting» para terminar de liberar la presión y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Desmenuza el pernil con dos tenedores y mézclalo con la salsa de la olla.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Queda ideal para tacos, sándwiches o encima de arroz.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del recetario oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "ossobuco",
+      "title": "Ossobuco al vino",
+      "category": "Carnes",
+      "servings": 4,
+      "difficulty": "media",
+      "totalMinutes": 85,
+      "tags": [
+        "italiano",
+        "elegante",
+        "vacuno"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Ebook oficial Midea Brasil (adaptado al panel chileno)",
+        "url": "https://www.midea.com/content/dam/midea-aem/br/portateis/fritadeiras-el%C3%A9tricas/multi-cookfryer-midea/ebook_multicooker_midea_A_v5-compactado.pdf"
+      },
+      "ingredients": [
+        {
+          "group": "Carne",
+          "qty": "4",
+          "unit": "unidades",
+          "item": "ossobuco de vacuno"
+        },
+        {
+          "group": "Carne",
+          "qty": "",
+          "unit": "",
+          "item": "harina para espolvorear"
+        },
+        {
+          "group": "Carne",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "aceite"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria picada"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "rama",
+          "item": "apio picado"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "vino blanco"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "caldo de carne"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "concentrado de tomate"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "hoja",
+          "item": "laurel"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Espolvorea los ossobucos con harina y séllalos en «Saltear» con el aceite.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 10,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Sella bien los bordes para que el relleno no se salga.",
+          "timer": false
+        },
+        {
+          "text": "Agrega la cebolla, la zanahoria, el apio y el ajo; cocina unos minutos. Incorpora el vino, el caldo, el concentrado de tomate y el laurel.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Carne» en nivel «A Punto».",
+          "device": {
+            "function": "Carne",
+            "timeMinutes": 45,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural durante 10 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa, ajusta la sal y sirve con el jugo y una ramita de perejil.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Acompaña con puré de papas o polenta.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del ebook oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "albondigas-al-tomate",
+      "title": "Albóndigas al tomate",
+      "category": "Carnes",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 40,
+      "tags": [
+        "comida diaria",
+        "niños",
+        "rapido"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de albóndigas para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Albóndigas",
+          "qty": "500",
+          "unit": "g",
+          "item": "carne molida"
+        },
+        {
+          "group": "Albóndigas",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "huevo"
+        },
+        {
+          "group": "Albóndigas",
+          "qty": "3",
+          "unit": "cucharadas",
+          "item": "pan rallado"
+        },
+        {
+          "group": "Albóndigas",
+          "qty": "1/2",
+          "unit": "unidad",
+          "item": "cebolla rallada"
+        },
+        {
+          "group": "Albóndigas",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "comino"
+        },
+        {
+          "group": "Albóndigas",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Salsa",
+          "qty": "700",
+          "unit": "ml",
+          "item": "salsa de tomate"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "azúcar"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "orégano"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Mezcla la carne, el huevo, el pan rallado, la cebolla, el comino, la sal y la pimienta. Forma bolitas.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Humedece tus manos para que la mezcla no se pegue.",
+          "timer": false
+        },
+        {
+          "text": "Calienta el aceite en «Saltear» y dora las albóndigas por fuera.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la salsa de tomate, el azúcar y el orégano. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Mi Receta» y ajusta el tiempo a 10 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y sirve con arroz o pasta.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "pollo-arvejado",
+      "title": "Pollo arvejado",
+      "category": "Aves",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 45,
+      "tags": [
+        "chileno",
+        "casero",
+        "pollo"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de pollo arvejado para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "kg",
+          "item": "trutros o presas de pollo"
+        },
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "papas en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "200",
+          "unit": "g",
+          "item": "arvejas frescas o congeladas"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "caldo de pollo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y paprika"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y dora el pollo con la sal, la pimienta y la paprika.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 8,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la cebolla y la zanahoria, mezcla y vierte el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Pollo» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Pollo",
+            "timeMinutes": 18,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa con cuidado.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega las papas y las arvejas y cocina en «Mi Receta» 8 minutos más a presión.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 8,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": "Si las arvejas son congeladas, agrégalas recién en este paso.",
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», ajusta la sal y sirve.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "pollo-al-curry",
+      "title": "Pollo al curry con leche de coco",
+      "category": "Aves",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 35,
+      "tags": [
+        "asiatico",
+        "cremoso",
+        "pollo"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de pollo al curry para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pollo",
+          "qty": "800",
+          "unit": "g",
+          "item": "pechuga o trutro en cubos"
+        },
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en rodajas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento en tiras"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "curry en polvo"
+        },
+        {
+          "group": "Salsa",
+          "qty": "400",
+          "unit": "ml",
+          "item": "leche de coco"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "sal"
+        },
+        {
+          "group": "Salsa",
+          "qty": "",
+          "unit": "",
+          "item": "cilantro fresco para servir"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla, el ajo, la zanahoria y el pimiento.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el pollo, el curry y la sal; mezcla para cubrir. Vierte la leche de coco y cierra con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Curry» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Curry",
+            "timeMinutes": 15,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y ajusta la sal.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Sirve con arroz blanco y cilantro fresco picado.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Si la salsa quedó líquida, reduce 3 minutos en «Saltear» destapado.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "sobrecoxas-a-la-naranja",
+      "title": "Sobrecoxas a la naranja",
+      "category": "Aves",
+      "servings": 4,
+      "difficulty": "media",
+      "totalMinutes": 45,
+      "tags": [
+        "agridulce",
+        "pollo",
+        "horno"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Ebook oficial Midea Brasil (adaptado al panel chileno)",
+        "url": "https://www.midea.com/content/dam/midea-aem/br/portateis/fritadeiras-el%C3%A9tricas/multi-cookfryer-midea/ebook_multicooker_midea_A_v5-compactado.pdf"
+      },
+      "ingredients": [
+        {
+          "group": "Pollo",
+          "qty": "6",
+          "unit": "unidades",
+          "item": "sobrecoxas de pollo"
+        },
+        {
+          "group": "Pollo",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "naranjas (jugo y ralladura)"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "miel"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "salsa de soya"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "mostaza"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en rodajas"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "maicena"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta la olla en «Saltear» con un poco de aceite y dora las sobrecoxas por ambos lados.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 8,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Mezcla el jugo y la ralladura de naranja, la miel, la soya y la mostaza. Agrega la cebolla y el ajo a la olla y vierte la salsa.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Pollo» en nivel «A Punto».",
+          "device": {
+            "function": "Pollo",
+            "timeMinutes": 20,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y retira las sobrecoxas.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Disuelve la maicena en un poco de agua, agrega a la salsa y cocina en «Saltear» hasta espesar. Sirve sobre las sobrecoxas.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 4,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del ebook oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "pollo-entero-al-limon",
+      "title": "Pollo entero al limón",
+      "category": "Aves",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 55,
+      "tags": [
+        "domingo",
+        "familia",
+        "pollo"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de pollo entero para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pollo entero de 1,8 kg aproximadamente"
+        },
+        {
+          "group": "Pollo",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "limones"
+        },
+        {
+          "group": "Pollo",
+          "qty": "4",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Pollo",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "mantequilla"
+        },
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en rodajas"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "ramita",
+          "item": "romero"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "caldo de pollo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Frota el pollo con sal, pimienta, el jugo de un limón y el ajo picado. Coloca el otro limón y el romero dentro del pollo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Seca bien la piel antes de frotarlo para que tome mejor el sabor.",
+          "timer": false
+        },
+        {
+          "text": "Pon la cebolla en el fondo de la olla, acomoda el pollo con la pechuga hacia arriba y agrega el caldo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Pollo» en nivel «A Punto».",
+          "device": {
+            "function": "Pollo",
+            "timeMinutes": 30,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural durante 10 minutos.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Pasa la válvula a «Venting», abre la tapa y sirve el pollo con su jugo.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Si quieres la piel dorada, dora 5 minutos en «Asar» antes de servir.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "pechugas-a-la-mostaza",
+      "title": "Pechugas a la mostaza",
+      "category": "Aves",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 30,
+      "tags": [
+        "rapido",
+        "pollo",
+        "cremoso"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de pechugas a la mostaza para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pollo",
+          "qty": "4",
+          "unit": "unidades",
+          "item": "pechugas de pollo"
+        },
+        {
+          "group": "Pollo",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "mostaza"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "miel"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "caldo de pollo"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Salsa",
+          "qty": "200",
+          "unit": "ml",
+          "item": "crema para cocinar"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y dora las pechugas con sal y pimienta.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la cebolla, la mostaza, la miel y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Pollo» en nivel «Suave» y cocina bajo presión.",
+          "device": {
+            "function": "Pollo",
+            "timeMinutes": 12,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "Suave"
+          },
+          "tip": "El nivel «Suave» mantiene la pechuga más jugosa.",
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la crema y cocina en «Saltear» 3 minutos sin dejar de remover.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 3,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "salmon-al-vapor-con-verduras",
+      "title": "Salmón al vapor con verduras",
+      "category": "Pescados y mariscos",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 25,
+      "tags": [
+        "saludable",
+        "rapido",
+        "pescado"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de salmón al vapor para olla multicooker",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pescado",
+          "qty": "4",
+          "unit": "filetes",
+          "item": "salmón"
+        },
+        {
+          "group": "Pescado",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y eneldo"
+        },
+        {
+          "group": "Pescado",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "limón en rodajas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "brócoli en ramilletes"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en bastones"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "aceite de oliva"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Vierte el agua en la olla y coloca el canasto de vapor.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "El agua no debe tocar el canasto.",
+          "timer": false
+        },
+        {
+          "text": "Acomoda el brócoli y la zanahoria en el canasto. Cierra la tapa con la válvula en «Sealing» y cocina en «Vapor».",
+          "device": {
+            "function": "Vapor",
+            "timeMinutes": 6,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el salmón sobre las verduras, condimenta con sal, pimienta, eneldo y rodajas de limón. Cocina en «Vapor» 5 minutos más.",
+          "device": {
+            "function": "Vapor",
+            "timeMinutes": 5,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "El salmón está listo cuando se separa en lascas con el tenedor.",
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y sirve con un hilo de aceite de oliva.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "merluza-al-limon",
+      "title": "Merluza al limón",
+      "category": "Pescados y mariscos",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 20,
+      "tags": [
+        "ligero",
+        "rapido",
+        "pescado"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de merluza al vapor para olla multicooker",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pescado",
+          "qty": "4",
+          "unit": "filetes",
+          "item": "merluza"
+        },
+        {
+          "group": "Pescado",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "limones"
+        },
+        {
+          "group": "Pescado",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo picado"
+        },
+        {
+          "group": "Pescado",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "perejil picado"
+        },
+        {
+          "group": "Pescado",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "aceite de oliva"
+        },
+        {
+          "group": "Pescado",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Vierte el agua en la olla y coloca el canasto de vapor con rodajas de limón en el fondo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Acomoda los filetes, condimenta con sal, pimienta, ajo y perejil. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Vapor» y cocina 6 minutos.",
+          "device": {
+            "function": "Vapor",
+            "timeMinutes": 6,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "Si los filetes son gruesos, agrega 2 minutos.",
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y rocía con jugo de limón y aceite de oliva.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "moqueca-de-pescado",
+      "title": "Moqueca de pescado",
+      "category": "Pescados y mariscos",
+      "servings": 4,
+      "difficulty": "media",
+      "totalMinutes": 40,
+      "tags": [
+        "brasileño",
+        "coco",
+        "pescado"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Ebook oficial Midea Brasil (adaptado al panel chileno)",
+        "url": "https://www.midea.com/content/dam/midea-aem/br/portateis/fritadeiras-el%C3%A9tricas/multi-cookfryer-midea/ebook_multicooker_midea_A_v5-compactado.pdf"
+      },
+      "ingredients": [
+        {
+          "group": "Pescado",
+          "qty": "600",
+          "unit": "g",
+          "item": "pescado firme en trozos (merluza, corvina)"
+        },
+        {
+          "group": "Pescado",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y jugo de limón"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en rodajas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento rojo en tiras"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento amarillo en tiras"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "tomates en rodajas"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "aceite de oliva"
+        },
+        {
+          "group": "Salsa",
+          "qty": "200",
+          "unit": "ml",
+          "item": "leche de coco"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "cilantro picado"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "pimentón dulce"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla y los pimientos 5 minutos.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Haz capas con la mitad de los tomates, el pescado condimentado y el resto de los tomates. Vierte la leche de coco.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "No revuelvas: las capas mantienen los trozos enteros.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Sopa» en nivel «Suave».",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 8,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "Suave"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa con cuidado.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Espolvorea el cilantro y el pimentón y sirve con arroz blanco.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del ebook oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "camarones-al-ajillo",
+      "title": "Camarones al ajillo",
+      "category": "Pescados y mariscos",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 15,
+      "tags": [
+        "rapido",
+        "mariscos",
+        "entrada"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de camarones al ajillo para olla multicooker",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Camarones",
+          "qty": "500",
+          "unit": "g",
+          "item": "camarones pelados"
+        },
+        {
+          "group": "Camarones",
+          "qty": "4",
+          "unit": "dientes",
+          "item": "ajo laminado"
+        },
+        {
+          "group": "Camarones",
+          "qty": "3",
+          "unit": "cucharadas",
+          "item": "aceite de oliva"
+        },
+        {
+          "group": "Camarones",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "guindilla o ají picante"
+        },
+        {
+          "group": "Camarones",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "perejil picado"
+        },
+        {
+          "group": "Camarones",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "limón"
+        },
+        {
+          "group": "Camarones",
+          "qty": "",
+          "unit": "",
+          "item": "sal"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe el ajo y la guindilla hasta que aromen.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 3,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "El ajo no debe quemarse: baja el tiempo si empieza a oscurecer.",
+          "timer": false
+        },
+        {
+          "text": "Agrega los camarones, la sal y cocina en «Saltear» removiendo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 4,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Están listos cuando cambian a color rosado y se curvan.",
+          "timer": false
+        },
+        {
+          "text": "Apaga, agrega el perejil y el jugo de limón y sirve de inmediato.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "cazuela-de-vacuno",
+      "title": "Cazuela de vacuno",
+      "category": "Sopas y cazuelas",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 95,
+      "tags": [
+        "chilena",
+        "carne",
+        "verduras",
+        "casera"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "comunitaria",
+        "name": "TrendTIC (receta para la Midea Daily Food)",
+        "url": "https://www.trendtic.cl/2023/05/aprende-a-cocinar-estos-ricos-platos-calientes-para-pasar-el-frio-en-tu-olla-multicoccion%ef%bb%bf/"
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "kg",
+          "item": "tapapecho"
+        },
+        {
+          "group": "Base",
+          "qty": "1/2",
+          "unit": "unidad",
+          "item": "pimentón en tiras"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en tiras"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "ramita",
+          "item": "apio"
+        },
+        {
+          "group": "Base",
+          "qty": "6",
+          "unit": "unidades",
+          "item": "papas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "porotos verdes"
+        },
+        {
+          "group": "Base",
+          "qty": "6",
+          "unit": "trozos",
+          "item": "zapallo"
+        },
+        {
+          "group": "Base",
+          "qty": "6",
+          "unit": "trozos",
+          "item": "choclo"
+        },
+        {
+          "group": "Líquidos y aliños",
+          "qty": "1 1/2",
+          "unit": "litro",
+          "item": "agua fría"
+        },
+        {
+          "group": "Líquidos y aliños",
+          "qty": "3",
+          "unit": "cucharadas",
+          "item": "arroz"
+        },
+        {
+          "group": "Líquidos y aliños",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "sal"
+        },
+        {
+          "group": "Líquidos y aliños",
+          "qty": "1",
+          "unit": "pizca",
+          "item": "orégano"
+        },
+        {
+          "group": "Al final",
+          "qty": "",
+          "unit": "",
+          "item": "perejil picado"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Coloca la carne, los dientes de ajo y el pimentón en la olla. Presiona «Saltear» para sellar la carne.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 30,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Sella la carne por todos lados para que la cazuela tome sabor. Revuelve de vez en cuando.",
+          "timer": false
+        },
+        {
+          "text": "Cuando la olla entre en «Mantener Caliente», agrega las verduras, el agua con sal y el arroz. Cierra la tapa herméticamente.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "Verifica que la junta de la tapa esté bien colocada.",
+          "timer": false
+        },
+        {
+          "text": "Presiona «Sopa» y deja cocinar a presión.",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 25,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Al terminar el bip, la olla pasa a «Mantener Caliente». Mueve la válvula a «Venting» con cuidado para liberar la presión.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Mantén las manos y la cara lejos del vapor caliente.",
+          "timer": false
+        },
+        {
+          "text": "Abre la tapa, agrega el perejil picado y sirve.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Prueba y ajusta la sal antes de servir.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta de TrendTIC para la Midea Daily Food; el tiempo de «Sopa» se fijó en 25 minutos según el texto original."
+      ],
+      "image": null
+    },
+    {
+      "id": "sopa-de-carne-y-verduras",
+      "title": "Sopa de carne y verduras",
+      "category": "Sopas y cazuelas",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 55,
+      "tags": [
+        "chilena",
+        "invierno",
+        "sopa"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "comunitaria",
+        "name": "TrendTIC (receta para la Midea Daily Food)",
+        "url": "https://www.trendtic.cl/2023/05/aprende-a-cocinar-estos-ricos-platos-calientes-para-pasar-el-frio-en-tu-olla-multicoccion%ef%bb%bf/"
+      },
+      "ingredients": [
+        {
+          "group": "Carne y base",
+          "qty": "200",
+          "unit": "g",
+          "item": "carne en cubos (aguja, pechuga)"
+        },
+        {
+          "group": "Carne y base",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Carne y base",
+          "qty": "2",
+          "unit": "cucharaditas",
+          "item": "ajo picado"
+        },
+        {
+          "group": "Carne y base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "aceite de oliva"
+        },
+        {
+          "group": "Verduras",
+          "qty": "100",
+          "unit": "g",
+          "item": "camote en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "100",
+          "unit": "g",
+          "item": "papas en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "100",
+          "unit": "g",
+          "item": "zanahorias en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "100",
+          "unit": "g",
+          "item": "yuca en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "3",
+          "unit": "hojas",
+          "item": "repollo picado"
+        },
+        {
+          "group": "Líquido",
+          "qty": "500",
+          "unit": "ml",
+          "item": "caldo de verduras"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "sal"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "perejil picado"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y dora la carne con la cebolla y el ajo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 10,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el camote, las papas, las zanahorias, la yuca y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Sopa» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 25,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega el repollo y el perejil.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cocina en «Saltear» 4 minutos para que el repollo se suavice y ajusta la sal.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 4,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Revuelve bien antes de servir.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta de TrendTIC para la Midea Daily Food."
+      ],
+      "image": null
+    },
+    {
+      "id": "sopa-de-cebolla",
+      "title": "Sopa de cebolla",
+      "category": "Sopas y cazuelas",
+      "servings": 4,
+      "difficulty": "media",
+      "totalMinutes": 60,
+      "tags": [
+        "francesa",
+        "invierno",
+        "vegetariana"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Ebook oficial Midea Brasil (adaptado al panel chileno)",
+        "url": "https://www.midea.com/content/dam/midea-aem/br/portateis/fritadeiras-el%C3%A9tricas/multi-cookfryer-midea/ebook_multicooker_midea_A_v5-compactado.pdf"
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "4",
+          "unit": "unidades",
+          "item": "cebollas grandes en plumas"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "mantequilla"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "azúcar"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "harina"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "litro",
+          "item": "caldo de verduras"
+        },
+        {
+          "group": "Líquido",
+          "qty": "100",
+          "unit": "ml",
+          "item": "vino blanco"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "ramita",
+          "item": "tomillo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Para servir",
+          "qty": "4",
+          "unit": "rebanadas",
+          "item": "pan tostado"
+        },
+        {
+          "group": "Para servir",
+          "qty": "100",
+          "unit": "g",
+          "item": "queso gruyère rallado"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Derrite la mantequilla con el aceite en «Saltear» y cocina las cebollas con el azúcar hasta caramelizar.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 18,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Revuelve cada tanto: la cebolla debe quedar dorada, no quemada.",
+          "timer": true
+        },
+        {
+          "text": "Espolvorea la harina, mezcla un minuto y agrega el vino, el caldo y el tomillo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Sopa».",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y ajusta sal y pimienta.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Sirve en tazones con una rebanada de pan tostado y queso encima. Tapa la olla 3 minutos para que el queso se derrita.",
+          "device": {
+            "function": null,
+            "timeMinutes": 3,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Con la olla caliente y apagada basta; no vuelvas a presurizar.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del ebook oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "crema-de-zapallo",
+      "title": "Crema de zapallo",
+      "category": "Sopas y cazuelas",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 40,
+      "tags": [
+        "cremosa",
+        "vegetariana",
+        "invierno"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de crema de zapallo para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "700",
+          "unit": "g",
+          "item": "zapallo pelado en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en rodajas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "papa en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Líquido",
+          "qty": "700",
+          "unit": "ml",
+          "item": "caldo de verduras"
+        },
+        {
+          "group": "Líquido",
+          "qty": "100",
+          "unit": "ml",
+          "item": "crema"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y nuez moscada"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla hasta que esté transparente.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el zapallo, la zanahoria, la papa y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Sopa» y cocina bajo presión.",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 12,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y licúa con la crema hasta obtener una textura suave.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Licúa en tandas si la licuadora es pequeña.",
+          "timer": false
+        },
+        {
+          "text": "Devuelve la crema a la olla, condimenta con sal, pimienta y nuez moscada y calienta 3 minutos en «Saltear».",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 3,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "caldo-de-pollo",
+      "title": "Caldo de pollo casero",
+      "category": "Sopas y cazuelas",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 60,
+      "tags": [
+        "base",
+        "casero",
+        "congelable"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de caldo de pollo para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "kg",
+          "item": "carcasa y trutros de pollo"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla en cuartos"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "zanahorias en trozos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "rama",
+          "item": "apio"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "puerro"
+        },
+        {
+          "group": "Base",
+          "qty": "3",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "hojas",
+          "item": "laurel"
+        },
+        {
+          "group": "Líquido",
+          "qty": "8",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y perejil"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Pon todos los ingredientes en la olla, sin llenar más de dos tercios.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "El caldo se congela en porciones y dura hasta 3 meses.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Caldo».",
+          "device": {
+            "function": "Caldo",
+            "timeMinutes": 40,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural durante 10 minutos.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Pasa la válvula a «Venting», abre la tapa y cuela el caldo.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Desecha las verduras; ya entregaron todo su sabor.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "sopa-de-verduras",
+      "title": "Sopa de verduras",
+      "category": "Sopas y cazuelas",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 30,
+      "tags": [
+        "vegetariana",
+        "ligera",
+        "semanal"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de sopa de verduras para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "zanahorias en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "papas en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "zapallo en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "puerro en rodajas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "porotos verdes"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "litro",
+          "item": "caldo de verduras"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y perejil"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla y el puerro.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el resto de las verduras y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Sopa» y cocina bajo presión.",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 12,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa, agrega el perejil y ajusta la sal.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "arroz-blanco",
+      "title": "Arroz blanco",
+      "category": "Arroces y granos",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 30,
+      "tags": [
+        "base",
+        "acompañamiento",
+        "rapido"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Recetario oficial Midea (Brasil, adaptado al panel chileno)",
+        "url": "https://studylib.net/doc/27737830/11677-livro-de-receitas---panela-de-pressa--o-ele--trica-..."
+      },
+      "ingredients": [
+        {
+          "group": "Arroz",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "arroz blanco, lavado y escurrido"
+        },
+        {
+          "group": "Arroz",
+          "qty": "1",
+          "unit": "hoja",
+          "item": "laurel"
+        },
+        {
+          "group": "Arroz",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "sal"
+        },
+        {
+          "group": "Arroz",
+          "qty": "",
+          "unit": "",
+          "item": "agua hasta la línea interior según tazas de arroz"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Lava el arroz hasta que el agua salga clara y escúrrelo bien.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Quitar el almidón evita que se apelmine.",
+          "timer": false
+        },
+        {
+          "text": "Pon el arroz, la sal y el laurel en la olla. Agrega agua hasta la línea que corresponde a la cantidad de tazas (usa el vaso medidor incluido).",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Distribuye el arroz parejo con la espátula.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa firmemente y deja la válvula en «Sealing». Presiona «Arroz» y elige nivel «A Punto».",
+          "device": {
+            "function": "Arroz",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": "«A Punto» es el nivel recomendado para arroz blanco.",
+          "timer": false
+        },
+        {
+          "text": "Al oír el bip, la olla pasa a «Mantener Caliente». Mueve la válvula a «Venting», espera que salga todo el vapor y abre.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Suelta el arroz con la espátula antes de servir.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del libro oficial de Midea (versión brasileña del panel) al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "arroz-con-pollo",
+      "title": "Arroz con pollo",
+      "category": "Arroces y granos",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 45,
+      "tags": [
+        "chileno",
+        "completo",
+        "pollo"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de arroz con pollo para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "kg",
+          "item": "trutros en presas"
+        },
+        {
+          "group": "Pollo",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "arroz"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "3",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Líquido",
+          "qty": "4",
+          "unit": "tazas",
+          "item": "caldo de pollo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "pimentón o azafrán"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        },
+        {
+          "group": "Al final",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "arvejas"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y dora el pollo con sal y pimienta.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 10,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la cebolla, la zanahoria, el pimiento, el ajo y el pimentón. Cocina 3 minutos y agrega el arroz y el caldo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 3,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Revuelve el arroz para que se impregne de los aliños.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Arroz» en nivel «A Punto».",
+          "device": {
+            "function": "Arroz",
+            "timeMinutes": 12,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega las arvejas. Deja reposar 5 minutos tapado.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "El reposo termina de cocinar el arroz sin pasarlo.",
+          "timer": false
+        },
+        {
+          "text": "Suelta el arroz con la espátula y sirve.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "arroz-integral",
+      "title": "Arroz integral",
+      "category": "Arroces y granos",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 50,
+      "tags": [
+        "saludable",
+        "base",
+        "acompañamiento"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Recetario oficial Midea (Brasil, adaptado al panel chileno)",
+        "url": "https://studylib.net/doc/27737830/11677-livro-de-receitas---panela-de-pressa--o-ele--trica-..."
+      },
+      "ingredients": [
+        {
+          "group": "Arroz",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "arroz integral"
+        },
+        {
+          "group": "Arroz",
+          "qty": "4 1/2",
+          "unit": "tazas",
+          "item": "agua o caldo"
+        },
+        {
+          "group": "Arroz",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "sal"
+        },
+        {
+          "group": "Arroz",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Arroz",
+          "qty": "1",
+          "unit": "hoja",
+          "item": "laurel"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Lava el arroz integral y escúrrelo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Si tienes tiempo, déjalo en remojo 30 minutos para acortar la cocción.",
+          "timer": false
+        },
+        {
+          "text": "Pon todos los ingredientes en la olla y mezcla.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Arroz» en nivel «A Punto».",
+          "device": {
+            "function": "Arroz",
+            "timeMinutes": 22,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 10 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "La liberación natural deja el grano más suelto.",
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa y suelta el arroz con la espátula.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del recetario oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "risotto-de-champinones",
+      "title": "Risotto de champiñones",
+      "category": "Arroces y granos",
+      "servings": 4,
+      "difficulty": "media",
+      "totalMinutes": 40,
+      "tags": [
+        "italiano",
+        "cremoso",
+        "vegetariano"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Ebook oficial Midea Brasil (adaptado al panel chileno)",
+        "url": "https://www.midea.com/content/dam/midea-aem/br/portateis/fritadeiras-el%C3%A9tricas/multi-cookfryer-midea/ebook_multicooker_midea_A_v5-compactado.pdf"
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1 1/2",
+          "unit": "tazas",
+          "item": "arroz arborio"
+        },
+        {
+          "group": "Base",
+          "qty": "300",
+          "unit": "g",
+          "item": "champiñones laminados"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Base",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "vino blanco"
+        },
+        {
+          "group": "Base",
+          "qty": "4",
+          "unit": "tazas",
+          "item": "caldo de verduras caliente"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "mantequilla"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Al final",
+          "qty": "50",
+          "unit": "g",
+          "item": "queso parmesano rallado"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite y una cucharada de mantequilla en «Saltear» y dora los champiñones.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "No los muevas demasiado para que se doren.",
+          "timer": false
+        },
+        {
+          "text": "Agrega la cebolla, el ajo y el arroz; revuelve un minuto. Vierte el vino y deja evaporar.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 4,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el caldo, cierra la tapa con la válvula en «Sealing» y presiona «Mi Receta» en 7 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 7,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Incorpora la mantequilla restante y el parmesano, mezcla con energía y sirve de inmediato.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "El risotto se sirve cremoso; si esperas, se apelmaza.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del ebook oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "arroz-primavera",
+      "title": "Arroz primavera",
+      "category": "Arroces y granos",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 30,
+      "tags": [
+        "vegetariano",
+        "colorido",
+        "rapido"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de arroz primavera para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "arroz"
+        },
+        {
+          "group": "Base",
+          "qty": "3",
+          "unit": "tazas",
+          "item": "caldo o agua"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en cubos pequeños"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "arvejas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1/2",
+          "unit": "unidad",
+          "item": "pimiento rojo en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "choclo en granos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "cebollines picados"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "aceite"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y pimienta"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la zanahoria, el pimiento y el choclo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el arroz, las arvejas, el caldo y la sal. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Arroz» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Arroz",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega el cebollín.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Suelta el arroz con la espátula y sirve.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "lentejas-guisadas",
+      "title": "Lentejas guisadas",
+      "category": "Legumbres",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 45,
+      "tags": [
+        "chileno",
+        "economico",
+        "semanal"
+      ],
+      "risk": "legumbres",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de lentejas guisadas para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Legumbres",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "lentejas lavadas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento picado"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "concentrado de tomate"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "comino"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "hojas",
+          "item": "laurel"
+        },
+        {
+          "group": "Líquido",
+          "qty": "6",
+          "unit": "tazas",
+          "item": "agua o caldo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y aceite"
+        },
+        {
+          "group": "Opcional",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "chorizo en rodajas"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla, la zanahoria, el pimiento y el ajo. Agrega el concentrado de tomate y el comino.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 8,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "No llenes la olla más de la mitad: las legumbres hacen espuma.",
+          "timer": false
+        },
+        {
+          "text": "Agrega las lentejas, el laurel y el agua. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Legumbres» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Legumbres",
+            "timeMinutes": 12,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": "Las lentejas no necesitan remojo previo.",
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 5 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 5,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa, agrega la sal al final y ajusta el líquido si quedaron muy espesas.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Salar al final mantiene las legumbres tiernas.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "porotos-granados",
+      "title": "Porotos granados",
+      "category": "Legumbres",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 65,
+      "tags": [
+        "chileno",
+        "verano",
+        "tradicional"
+      ],
+      "risk": "legumbres",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de porotos granados para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Legumbres",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "porotos granados o blancos remojados 8 horas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "500",
+          "unit": "g",
+          "item": "zapallo en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "choclos en trozos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "merkén o pimentón"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "orégano"
+        },
+        {
+          "group": "Líquido",
+          "qty": "6",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, aceite y albahaca"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla, el ajo, el merkén y el orégano.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Recuerda no superar la mitad de la olla con legumbres.",
+          "timer": false
+        },
+        {
+          "text": "Agrega los porotos escurridos y el agua. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Legumbres» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Legumbres",
+            "timeMinutes": 25,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega el zapallo y el choclo.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra de nuevo y cocina 10 minutos más en «Legumbres».",
+          "device": {
+            "function": "Legumbres",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», agrega sal y albahaca y sirve.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "garbanzos-al-curry",
+      "title": "Garbanzos al curry",
+      "category": "Legumbres",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 55,
+      "tags": [
+        "vegetariano",
+        "curry",
+        "economico"
+      ],
+      "risk": "legumbres",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de garbanzos al curry para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Legumbres",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "garbanzos remojados 8 horas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "curry en polvo"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "tomate triturado"
+        },
+        {
+          "group": "Líquido",
+          "qty": "400",
+          "unit": "ml",
+          "item": "leche de coco"
+        },
+        {
+          "group": "Líquido",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, aceite y cilantro"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla, el ajo, la zanahoria y el curry hasta que aromen.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Tostar el curry un minuto potencia su sabor.",
+          "timer": false
+        },
+        {
+          "text": "Agrega los garbanzos, el tomate, la leche de coco y el agua. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Curry» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Curry",
+            "timeMinutes": 22,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 10 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa, agrega sal y cilantro y sirve con arroz basmati.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "porotos-negros",
+      "title": "Porotos negros",
+      "category": "Legumbres",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 60,
+      "tags": [
+        "brasileño",
+        "base",
+        "economico"
+      ],
+      "risk": "legumbres",
+      "source": {
+        "kind": "original",
+        "name": "Recetario oficial Midea (Brasil, adaptado al panel chileno)",
+        "url": "https://studylib.net/doc/27737830/11677-livro-de-receitas---panela-de-pressa--o-ele--trica-..."
+      },
+      "ingredients": [
+        {
+          "group": "Legumbres",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "porotos negros remojados 8 horas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "3",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "pimiento picado"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "comino"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "orégano"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "hojas",
+          "item": "laurel"
+        },
+        {
+          "group": "Líquido",
+          "qty": "6",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y aceite"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla, el ajo, el pimiento y las especias.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega los porotos escurridos, el laurel y el agua. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "Llena como máximo la mitad de la olla.",
+          "timer": false
+        },
+        {
+          "text": "Presiona «Legumbres» en nivel «A Punto» y cocina bajo presión.",
+          "device": {
+            "function": "Legumbres",
+            "timeMinutes": 25,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 10 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa, agrega la sal y cocina 5 minutos en «Saltear» para espesar el caldo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Sirve con arroz blanco y una rodaja de naranja.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del recetario oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "crema-de-arvejas",
+      "title": "Crema de arvejas partidas",
+      "category": "Legumbres",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 45,
+      "tags": [
+        "cremosa",
+        "invierno",
+        "economica"
+      ],
+      "risk": "legumbres",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de crema de arvejas para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Legumbres",
+          "qty": "1 1/2",
+          "unit": "tazas",
+          "item": "arvejas partidas secas, lavadas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "zanahoria en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "papa en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "aceite"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "litro",
+          "item": "caldo de verduras"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y menta fresca"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla, la zanahoria y la papa.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "No llenes más de la mitad: las arvejas hacen espuma.",
+          "timer": false
+        },
+        {
+          "text": "Agrega las arvejas y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Sopa» y cocina bajo presión.",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 20,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 10 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa y licúa hasta obtener una crema. Ajusta la sal y sirve con menta.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "macarrones-con-queso",
+      "title": "Macarrones con queso",
+      "category": "Pastas",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 25,
+      "tags": [
+        "niños",
+        "rapido",
+        "cremoso"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Blog Midea México (receta para olla de presión)",
+        "url": "https://www.midea.com/mx/blog/ver-todas/recetas/como-hacer-macarrones-con-queso-2025-jan-27"
+      },
+      "ingredients": [
+        {
+          "group": "Pasta",
+          "qty": "350",
+          "unit": "g",
+          "item": "macarrones"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "caldo de pollo"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "leche entera"
+        },
+        {
+          "group": "Líquido",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "mantequilla"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1/2",
+          "unit": "cucharadita",
+          "item": "ajo en polvo"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1/2",
+          "unit": "cucharadita",
+          "item": "sal"
+        },
+        {
+          "group": "Quesos",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "queso cheddar rallado"
+        },
+        {
+          "group": "Quesos",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "queso parmesano rallado"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "pimienta negra"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Enciende la olla en «Saltear» y derrite la mantequilla con el ajo y la sal.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 2,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega los macarrones, el caldo, la leche y el agua. Mezcla y cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "El líquido debe cubrir la pasta.",
+          "timer": false
+        },
+        {
+          "text": "Presiona «Mi Receta» y ajusta a 5 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 5,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega los quesos.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Revuelve hasta que los quesos se derritan y la mezcla quede cremosa. Sazona con pimienta y sirve.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Añade 2 cucharadas de queso crema para una textura extra cremosa.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta del blog oficial de Midea México, ajustada al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "pasta-con-salsa-bolonesa",
+      "title": "Pasta con salsa boloñesa",
+      "category": "Pastas",
+      "servings": 4,
+      "difficulty": "media",
+      "totalMinutes": 50,
+      "tags": [
+        "italiano",
+        "carne",
+        "semanal"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de pasta boloñesa para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Salsa",
+          "qty": "400",
+          "unit": "g",
+          "item": "carne molida"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Salsa",
+          "qty": "700",
+          "unit": "ml",
+          "item": "salsa de tomate"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "orégano"
+        },
+        {
+          "group": "Salsa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "azúcar"
+        },
+        {
+          "group": "Pasta",
+          "qty": "400",
+          "unit": "g",
+          "item": "pasta corta"
+        },
+        {
+          "group": "Pasta",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta, aceite y queso rallado"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y dora la carne con la cebolla y el ajo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 8,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la salsa de tomate, el orégano, el azúcar, sal y pimienta. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Mi Receta» en 10 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y agrega la pasta y el agua.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa y cocina 8 minutos más en «Mi Receta».",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 8,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y sirve con queso rallado.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Si la pasta quedó seca, agrega un poco de agua caliente.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "tallarines-al-alfredo",
+      "title": "Tallarines Alfredo",
+      "category": "Pastas",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 25,
+      "tags": [
+        "cremoso",
+        "rapido",
+        "vegetariano"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de tallarines Alfredo para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Pasta",
+          "qty": "400",
+          "unit": "g",
+          "item": "tallarines o fettuccine"
+        },
+        {
+          "group": "Pasta",
+          "qty": "3",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Salsa",
+          "qty": "200",
+          "unit": "ml",
+          "item": "crema para cocinar"
+        },
+        {
+          "group": "Salsa",
+          "qty": "50",
+          "unit": "g",
+          "item": "mantequilla"
+        },
+        {
+          "group": "Salsa",
+          "qty": "100",
+          "unit": "g",
+          "item": "queso parmesano rallado"
+        },
+        {
+          "group": "Salsa",
+          "qty": "2",
+          "unit": "dientes",
+          "item": "ajo picado"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y nuez moscada"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta la mantequilla en «Saltear» y sofríe el ajo sin que se dore.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 2,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la pasta y el agua. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Mi Receta» y ajusta a 6 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 6,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega la crema y el parmesano fuera del fuego, mezcla y sazona con sal, pimienta y nuez moscada.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "No vuelvas a hervir la crema: se puede cortar.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "charquican-vegetariano",
+      "title": "Charquicán vegetariano",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 45,
+      "tags": [
+        "chileno",
+        "vegetariano",
+        "tradicional"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "comunitaria",
+        "name": "TrendTIC (receta para la Midea Daily Food)",
+        "url": "https://www.trendtic.cl/2023/05/aprende-a-cocinar-estos-ricos-platos-calientes-para-pasar-el-frio-en-tu-olla-multicoccion%ef%bb%bf/"
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1/2",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "diente",
+          "item": "ajo picado"
+        },
+        {
+          "group": "Base",
+          "qty": "250",
+          "unit": "g",
+          "item": "carne de soya hidratada"
+        },
+        {
+          "group": "Verduras",
+          "qty": "300",
+          "unit": "g",
+          "item": "zapallo pelado en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "4",
+          "unit": "unidades",
+          "item": "papas medianas en cubos"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "choclo"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "arvejas"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "porotos verdes picados"
+        },
+        {
+          "group": "Líquido",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "caldo de verduras"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "paprika"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "comino, orégano, sal, pimienta y aceite"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Hidrata la carne de soya según el envase y aliña con sal, pimienta, paprika, comino y orégano.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla, el ajo y la soya.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 10,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega el zapallo, las papas y el caldo. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Mi Receta» en 15 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 15,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega el choclo, las arvejas y los porotos verdes.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cocina 4 minutos en «Saltear», pisando parte de las papas para espesar. Ajusta la sal.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 4,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "El charquicán se sirve espeso, casi como puré.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta de TrendTIC para la Midea Daily Food."
+      ],
+      "image": null
+    },
+    {
+      "id": "papas-al-vapor",
+      "title": "Papas al vapor",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 25,
+      "tags": [
+        "guarnicion",
+        "base",
+        "rapido"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de papas al vapor para olla multicooker",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "kg",
+          "item": "papas medianas"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, romero y aceite de oliva"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Vierte el agua en la olla y coloca el canasto de vapor.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Acomoda las papas enteras o en mitades y espolvorea sal y romero.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Las papas del mismo tamaño se cocinan parejas.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Vapor».",
+          "device": {
+            "function": "Vapor",
+            "timeMinutes": 15,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y pincha una papa para verificar.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Si están firmes, cocina 3 minutos más.",
+          "timer": false
+        },
+        {
+          "text": "Sirve con un hilo de aceite de oliva.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "verduras-al-vapor",
+      "title": "Verduras al vapor",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 20,
+      "tags": [
+        "saludable",
+        "guarnicion",
+        "rapido"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de verduras al vapor para olla multicooker",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "brócoli en ramilletes"
+        },
+        {
+          "group": "Verduras",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "zanahorias en bastones"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "porotos verdes"
+        },
+        {
+          "group": "Verduras",
+          "qty": "1",
+          "unit": "taza",
+          "item": "choclo en trozos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, aceite de oliva y limón"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Vierte el agua en la olla y coloca el canasto de vapor.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Acomoda las verduras más duras abajo y las más tiernas arriba.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Vapor».",
+          "device": {
+            "function": "Vapor",
+            "timeMinutes": 6,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "6 minutos dejan las verduras al dente; 8 si las prefieres más blandas.",
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y aliña con sal, aceite y limón.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "pure-de-papas",
+      "title": "Puré de papas",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 35,
+      "tags": [
+        "guarnicion",
+        "cremoso",
+        "clasico"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de puré de papas para olla multicooker",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "kg",
+          "item": "papas peladas en cubos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "leche caliente"
+        },
+        {
+          "group": "Aliños",
+          "qty": "50",
+          "unit": "g",
+          "item": "mantequilla"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y nuez moscada"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Vierte el agua en la olla y coloca las papas en el canasto de vapor.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Vapor».",
+          "device": {
+            "function": "Vapor",
+            "timeMinutes": 15,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y retira las papas.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Pisa las papas con la mantequilla y la leche caliente hasta obtener un puré suave.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "La leche caliente evita que el puré quede gomoso.",
+          "timer": false
+        },
+        {
+          "text": "Sazona con sal, pimienta y nuez moscada y sirve.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "choclo-cocido",
+      "title": "Choclo cocido",
+      "category": "Verduras y guarniciones",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 30,
+      "tags": [
+        "guarnicion",
+        "verano",
+        "simple"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de choclo al vapor para olla multicooker",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "4",
+          "unit": "unidades",
+          "item": "choclos con hojas o pelados"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal y mantequilla"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Vierte el agua en la olla y coloca la rejilla o canasto de vapor.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Acomoda los choclos en capas sin apretar. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "Con hojas quedan más dulces y jugosos.",
+          "timer": false
+        },
+        {
+          "text": "Presiona «Vapor» y cocina 20 minutos.",
+          "device": {
+            "function": "Vapor",
+            "timeMinutes": 20,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y sirve con sal y mantequilla.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "arroz-con-leche",
+      "title": "Arroz con leche",
+      "category": "Dulces y postres",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 50,
+      "tags": [
+        "postre",
+        "chileno",
+        "clasico"
+      ],
+      "risk": "liquidos-espumosos",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de arroz con leche para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "arroz"
+        },
+        {
+          "group": "Líquido",
+          "qty": "4",
+          "unit": "tazas",
+          "item": "leche entera"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "rama",
+          "item": "canela"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "trozo",
+          "item": "cáscara de limón"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "azúcar"
+        },
+        {
+          "group": "Al final",
+          "qty": "1/4",
+          "unit": "taza",
+          "item": "pasas"
+        },
+        {
+          "group": "Al final",
+          "qty": "",
+          "unit": "",
+          "item": "canela molida"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Pon el arroz, la leche, el agua, la canela en rama y la cáscara de limón en la olla.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "No superes un tercio de la olla: la leche hace mucha espuma.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Sopa» en nivel «Suave».",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 15,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "Suave"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 10 minutos antes de mover la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "La liberación natural evita que la leche salga por la válvula.",
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa, retira la canela y la cáscara de limón, agrega el azúcar y las pasas.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cocina en «Saltear» 3 minutos removiendo hasta que espese. Sirve frío con canela molida.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 3,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Al enfriar espesa más.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "flan-de-vainilla",
+      "title": "Flan de vainilla",
+      "category": "Dulces y postres",
+      "servings": 6,
+      "difficulty": "media",
+      "totalMinutes": 55,
+      "tags": [
+        "postre",
+        "clasico",
+        "baño maria"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de flan al baño maría para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Caramelo",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "azúcar"
+        },
+        {
+          "group": "Caramelo",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "agua"
+        },
+        {
+          "group": "Flan",
+          "qty": "1",
+          "unit": "lata",
+          "item": "leche condensada"
+        },
+        {
+          "group": "Flan",
+          "qty": "1",
+          "unit": "lata",
+          "item": "leche evaporada"
+        },
+        {
+          "group": "Flan",
+          "qty": "3",
+          "unit": "unidades",
+          "item": "huevos"
+        },
+        {
+          "group": "Flan",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "vainilla"
+        },
+        {
+          "group": "Baño maría",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "agua"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Prepara el caramelo con el azúcar y el agua en un molde metálico y cubre el fondo.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Mueve el molde en círculos para repartir el caramelo.",
+          "timer": false
+        },
+        {
+          "text": "Licúa la leche condensada, la leche evaporada, los huevos y la vainilla. Vierte la mezcla en el molde.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cubre el molde con papel aluminio y colócalo sobre la rejilla dentro de la olla. Agrega el agua.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "El agua no debe pasar por encima del molde.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Mi Receta» en 25 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 25,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 15 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 15,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Retira el molde, deja enfriar y refrigera al menos 2 horas antes de desmoldar.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": "Pasa un cuchillo por el borde para desmoldar con cuidado.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "compota-de-manzana",
+      "title": "Compota de manzana",
+      "category": "Dulces y postres",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 25,
+      "tags": [
+        "postre",
+        "ligero",
+        "rapido"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de compota de manzana para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "4",
+          "unit": "unidades",
+          "item": "manzanas peladas y en cuartos"
+        },
+        {
+          "group": "Base",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "azúcar"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "rama",
+          "item": "canela"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "jugo de limón"
+        },
+        {
+          "group": "Líquido",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "agua"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Pon las manzanas, el azúcar, la canela, el limón y el agua en la olla.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Mi Receta» en 8 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 8,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting» y abre la tapa.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Retira la canela y sirve tibia o fría. Si quieres una compota más lisa, pisa las manzanas.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "queque-de-zanahoria",
+      "title": "Queque de zanahoria",
+      "category": "Dulces y postres",
+      "servings": 8,
+      "difficulty": "media",
+      "totalMinutes": 60,
+      "tags": [
+        "postre",
+        "horneado",
+        "zanahoria"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "original",
+        "name": "Recetario oficial Midea (Brasil, adaptado al panel chileno)",
+        "url": "https://studylib.net/doc/27737830/11677-livro-de-receitas---panela-de-pressa--o-ele--trica-..."
+      },
+      "ingredients": [
+        {
+          "group": "Masa",
+          "qty": "3",
+          "unit": "unidades",
+          "item": "zanahorias ralladas"
+        },
+        {
+          "group": "Masa",
+          "qty": "3",
+          "unit": "unidades",
+          "item": "huevos"
+        },
+        {
+          "group": "Masa",
+          "qty": "1 1/2",
+          "unit": "tazas",
+          "item": "azúcar"
+        },
+        {
+          "group": "Masa",
+          "qty": "1",
+          "unit": "taza",
+          "item": "aceite"
+        },
+        {
+          "group": "Masa",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "harina"
+        },
+        {
+          "group": "Masa",
+          "qty": "1",
+          "unit": "cucharada",
+          "item": "polvo de hornear"
+        },
+        {
+          "group": "Masa",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "canela"
+        },
+        {
+          "group": "Masa",
+          "qty": "1",
+          "unit": "pizca",
+          "item": "sal"
+        },
+        {
+          "group": "Baño maría",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "agua"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Mezcla los huevos, el azúcar, el aceite y la zanahoria rallada.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Incorpora la harina, el polvo de hornear, la canela y la sal sin batir en exceso.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "La mezcla debe quedar homogénea, no elástica.",
+          "timer": false
+        },
+        {
+          "text": "Vierte en un molde engrasado y enharinado de 20 cm y cúbrelo con papel aluminio.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "No llenes el molde más de dos tercios.",
+          "timer": false
+        },
+        {
+          "text": "Coloca el molde sobre la rejilla dentro de la olla y agrega el agua.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Mi Receta» en 35 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 35,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», retira el molde y deja enfriar 10 minutos antes de desmoldar.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Pincha el centro con un palillo: debe salir limpio.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Traducida y adaptada del recetario oficial brasileño de Midea al panel chileno."
+      ],
+      "image": null
+    },
+    {
+      "id": "peras-al-vino",
+      "title": "Peras al vino",
+      "category": "Dulces y postres",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 35,
+      "tags": [
+        "postre",
+        "elegante",
+        "invierno"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de peras al vino para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "4",
+          "unit": "unidades",
+          "item": "peras firmes peladas"
+        },
+        {
+          "group": "Líquido",
+          "qty": "500",
+          "unit": "ml",
+          "item": "vino tinto"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1/2",
+          "unit": "taza",
+          "item": "azúcar"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "rama",
+          "item": "canela"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "clavos de olor"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "trozo",
+          "item": "cáscara de naranja"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Pon las peras de pie en la olla y agrega el vino, el azúcar, la canela, los clavos y la cáscara de naranja.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "Elige peras firmes para que no se deshagan.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Mi Receta» en 10 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 5 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 5,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Retira las peras y reduce el líquido en «Saltear» hasta que espese ligeramente.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 5,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Sirve las peras bañadas con la salsa y un poco de cáscara de naranja.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "avena-con-manzana",
+      "title": "Avena con manzana",
+      "category": "Desayunos y bases",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 25,
+      "tags": [
+        "desayuno",
+        "invierno",
+        "rapido"
+      ],
+      "risk": "liquidos-espumosos",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de avena para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1 1/2",
+          "unit": "tazas",
+          "item": "avena tradicional"
+        },
+        {
+          "group": "Líquido",
+          "qty": "3",
+          "unit": "tazas",
+          "item": "leche"
+        },
+        {
+          "group": "Líquido",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "manzana rallada"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "canela"
+        },
+        {
+          "group": "Aliños",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "miel o azúcar"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "pizca",
+          "item": "sal"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Pon la avena, la leche, el agua, la manzana, la canela, la miel y la sal en la olla.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "No superes un tercio de la olla: la avena espuma mucho.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Sopa» en nivel «Suave».",
+          "device": {
+            "function": "Sopa",
+            "timeMinutes": 8,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "Suave"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Deja liberar la presión de forma natural 5 minutos y luego pasa la válvula a «Venting».",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": 5,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Abre la tapa, revuelve y sirve. Agrega más leche si te gusta más líquida.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "huevos-duros",
+      "title": "Huevos duros",
+      "category": "Desayunos y bases",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 15,
+      "tags": [
+        "desayuno",
+        "base",
+        "rapido"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de huevos duros al vapor para olla multicooker",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "6",
+          "unit": "unidades",
+          "item": "huevos"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "taza",
+          "item": "agua"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "pizca",
+          "item": "sal"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Vierte el agua en la olla y coloca la rejilla o canasto de vapor.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Acomoda los huevos con cuidado y cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": "Pincha la base de cada huevo con un alfiler para que no se revienten.",
+          "timer": false
+        },
+        {
+          "text": "Presiona «Vapor» y cocina 8 minutos.",
+          "device": {
+            "function": "Vapor",
+            "timeMinutes": 8,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y pasa los huevos a agua fría.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "El agua fría corta la cocción y facilita pelarlos.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "mote-con-huesillo",
+      "title": "Mote con huesillo",
+      "category": "Desayunos y bases",
+      "servings": 6,
+      "difficulty": "facil",
+      "totalMinutes": 75,
+      "tags": [
+        "chileno",
+        "tradicional",
+        "verano"
+      ],
+      "risk": "legumbres",
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de mote con huesillo para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Mote",
+          "qty": "2",
+          "unit": "tazas",
+          "item": "mote de trigo remojado 8 horas"
+        },
+        {
+          "group": "Mote",
+          "qty": "8",
+          "unit": "tazas",
+          "item": "agua"
+        },
+        {
+          "group": "Huesillos",
+          "qty": "250",
+          "unit": "g",
+          "item": "huesillos remojados"
+        },
+        {
+          "group": "Huesillos",
+          "qty": "1",
+          "unit": "taza",
+          "item": "azúcar"
+        },
+        {
+          "group": "Huesillos",
+          "qty": "1",
+          "unit": "rama",
+          "item": "canela"
+        },
+        {
+          "group": "Huesillos",
+          "qty": "2",
+          "unit": "unidades",
+          "item": "clavos de olor"
+        },
+        {
+          "group": "Huesillos",
+          "qty": "1",
+          "unit": "trozo",
+          "item": "cáscara de naranja"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Escurre el mote y ponlo en la olla con 8 tazas de agua.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": null,
+            "valve": null,
+            "level": null
+          },
+          "tip": "El remojo previo del mote es clave para que quede blando.",
+          "timer": false
+        },
+        {
+          "text": "Cierra la tapa con la válvula en «Sealing» y presiona «Legumbres» en nivel «A Punto».",
+          "device": {
+            "function": "Legumbres",
+            "timeMinutes": 30,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": "No llenes más de la mitad de la olla.",
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y agrega los huesillos, el azúcar, la canela, los clavos y la cáscara de naranja.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Cierra de nuevo y cocina 10 minutos en «Mi Receta».",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y deja enfriar. Sirve bien frío con su jugo.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Queda mejor si reposa en el refrigerador toda la noche.",
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    },
+    {
+      "id": "salsa-de-tomate-basica",
+      "title": "Salsa de tomate básica",
+      "category": "Desayunos y bases",
+      "servings": 4,
+      "difficulty": "facil",
+      "totalMinutes": 35,
+      "tags": [
+        "base",
+        "italiano",
+        "congelable"
+      ],
+      "risk": null,
+      "source": {
+        "kind": "adaptada",
+        "name": "Adaptación de salsa de tomate para olla a presión",
+        "url": null
+      },
+      "ingredients": [
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "kg",
+          "item": "tomates maduros picados"
+        },
+        {
+          "group": "Base",
+          "qty": "1",
+          "unit": "unidad",
+          "item": "cebolla picada"
+        },
+        {
+          "group": "Base",
+          "qty": "3",
+          "unit": "dientes",
+          "item": "ajo"
+        },
+        {
+          "group": "Base",
+          "qty": "2",
+          "unit": "cucharadas",
+          "item": "aceite de oliva"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "azúcar"
+        },
+        {
+          "group": "Aliños",
+          "qty": "1",
+          "unit": "cucharadita",
+          "item": "orégano"
+        },
+        {
+          "group": "Aliños",
+          "qty": "",
+          "unit": "",
+          "item": "sal, pimienta y albahaca"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Calienta el aceite en «Saltear» y sofríe la cebolla y el ajo.",
+          "device": {
+            "function": "Saltear",
+            "timeMinutes": 6,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Agrega los tomates, el azúcar, el orégano y la sal. Cierra la tapa con la válvula en «Sealing».",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        },
+        {
+          "text": "Presiona «Mi Receta» en 10 minutos.",
+          "device": {
+            "function": "Mi Receta",
+            "timeMinutes": 10,
+            "lid": "cerrada",
+            "valve": "Sealing",
+            "level": "A Punto"
+          },
+          "tip": null,
+          "timer": true
+        },
+        {
+          "text": "Libera la presión en «Venting», abre la tapa y tritura con la licuadora de mano o el tenedor.",
+          "device": {
+            "function": "Liberar presión",
+            "timeMinutes": null,
+            "lid": "cerrada",
+            "valve": "Venting",
+            "level": null
+          },
+          "tip": "Para una salsa más espesa, reduce 5 minutos en «Saltear».",
+          "timer": false
+        },
+        {
+          "text": "Agrega albahaca fresca y ajusta la sal. Usa o congela en porciones.",
+          "device": {
+            "function": null,
+            "timeMinutes": null,
+            "lid": "abierta",
+            "valve": null,
+            "level": null
+          },
+          "tip": null,
+          "timer": false
+        }
+      ],
+      "notes": [
+        "Receta adaptada de otra olla eléctrica a presión; los tiempos pueden requerir ajuste la primera vez que la hagas."
+      ],
+      "image": null
+    }
+  ]
+}

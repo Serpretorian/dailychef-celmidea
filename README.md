@@ -1,0 +1,153 @@
+# DailyChef — recetario guiado para Midea Daily Food 5.7 L
+
+Aplicación web instalable (PWA) de uso personal para cocinar con la olla
+multicooker **Midea Daily Food 5.7 L (MY-PC6007B)**. Replica la experiencia de
+cocina guiada de las Thermomix: recetas paso a paso, con los botones reales del
+panel, memoria de progreso y valoración personal.
+
+- **49 recetas** normalizadas al panel chileno, en 10 categorías.
+- Funciona **100 % sin internet** después de la primera carga.
+- Sin cuentas, sin backend, sin analítica: los datos viven en el teléfono.
+- Probada con auditoría Lighthouse: 100 en accesibilidad, buenas prácticas y SEO.
+
+## Qué hace
+
+| Función | Detalle |
+|---|---|
+| Biblioteca | Buscador por receta/ingrediente (sin acentos), filtros por categoría, dificultad y estado. |
+| Ingredientes | Lista agrupada para preparar todo antes de encender la olla. |
+| Modo guiado | Un paso por pantalla, chips de función/tiempo/válvula/nivel/tapa, tips. |
+| Memoria | «Siguiente» avanza; «Atrás» revisa sin perder el avance real; «Volver a donde quedé» retoma. Sobrevive cerrar la app. |
+| Temporizador | Cuenta regresiva por paso, con alarma sonora y vibración; sigue activo al navegar. |
+| Historial | Recetas preparadas, veces, fecha, estrellas 1–5 y nota personal. |
+| Respaldo | Exportar/importar un JSON con progreso, valoraciones y notas. |
+| Seguridad | Avisos para legumbres (máx. ½ olla) y líquidos que espuman (máx. ⅓). |
+
+## Usar en el teléfono (Android)
+
+La app necesita **una sola conexión inicial** para instalarse. Después funciona
+para siempre sin internet.
+
+1. Abrir la URL publicada en **Chrome** (por ejemplo,
+   `https://<usuario>.github.io/dailychef/`).
+2. Menú ⋮ → **«Añadir a pantalla de inicio»**.
+3. Abrir desde el ícono: se ve como una app propia, en pantalla completa.
+4. Probar en **modo avión**: biblioteca, recetas y modo guiado deben funcionar.
+5. En Ajustes → «Exportar mis datos» conviene guardar un respaldo tras las
+   primeras recetas.
+
+> Si la URL todavía no está publicada, sigue la sección «Despliegue».
+
+## Desarrollo local
+
+No hay build step: se sirve la carpeta tal cual.
+
+```bash
+cd CelMidea
+python3 -m http.server 8080
+# abrir http://localhost:8080
+```
+
+`localhost` es un contexto seguro, así que el service worker funciona. Abrir
+`index.html` con `file://` **no** funciona: el navegador bloquea módulos y SW.
+
+Comprobaciones:
+
+```bash
+node tools/validate.mjs     # valida las 49 recetas contra el panel real
+node tools/test-store.mjs   # 31 pruebas de progreso, valoraciones y respaldo
+node tools/make-icons.mjs   # regenera los íconos PNG
+```
+
+## Agregar o editar recetas
+
+La fuente de verdad es `data/recipes.json` (`{ "recipes": [...] }`). Cada receta
+se valida contra el esquema de `js/schema.js` y contra las funciones reales del
+panel definidas en `js/device.js`:
+
+```
+Carne, Pollo, Verduras, Legumbres, Arroz, Sopa, Caldo, Vapor, Curry,
+Saltear, Asar, Cocción Lenta, Mi Receta
+```
+
+Pasos de ejemplo con sus campos:
+
+```json
+{
+  "text": "Presiona «Legumbres» en nivel «A Punto» y cocina bajo presión.",
+  "device": {
+    "function": "Legumbres",
+    "timeMinutes": 12,
+    "lid": "cerrada",
+    "valve": "Sealing",
+    "level": "A Punto"
+  },
+  "tip": "Las lentejas no necesitan remojo previo.",
+  "timer": true
+}
+```
+
+Reglas de normalización (resumen de `EJECUCION.md`):
+
+- Toda cocción a presión indica tapa cerrada, válvula `Sealing` y nivel.
+- Las recetas adaptadas llevan `source.kind: "adaptada"` y una nota de
+  advertencia.
+- Legumbres → `risk: "legumbres"`; sopas cremosas/avena → `"liquidos-espumosos"`.
+- Tras cambiar el corpus: actualizar `data/recipes.meta.json`, correr
+  `node tools/validate.mjs` y subir la versión de `CACHE` en `sw.js`.
+
+## Despliegue en GitHub Pages
+
+1. Crear un repositorio y subir el contenido de esta carpeta a `main`.
+2. Settings → Pages → Deploy from a branch → `main` / `/ (root)`.
+3. Esperar la URL `https://<usuario>.github.io/<repo>/`.
+4. Abrir esa URL en Chrome del teléfono e instalar (ver arriba).
+
+Actualizaciones: `git push`; al abrir la app con conexión, el service worker
+descarga la versión nueva y la aplica en la siguiente apertura.
+
+## Estructura
+
+```
+index.html              shell de la app
+manifest.webmanifest    metadatos PWA
+sw.js                   precache offline (19 assets)
+css/styles.css          tema oscuro, tipografía grande
+js/device.js            funciones reales del panel (fuente de verdad)
+js/schema.js            validación del corpus
+js/store.js             progreso, estrellas, notas, export/import
+js/timer.js             temporizador global persistente
+js/ui.js                helpers de presentación
+js/app.js               router hash + arranque
+js/views/               library, recipe, guided, history, settings
+data/recipes.json       49 recetas
+data/recipes.meta.json  fuentes y fecha de compilación
+tools/                  validación, tests e íconos (solo desarrollo)
+PLAN.md                 decisiones de producto y arquitectura
+EJECUCION.md            brief de implementación por fases
+```
+
+## Fuentes del recetario
+
+- Recetario oficial Midea (Brasil), traducido y adaptado al panel chileno.
+- Ebook oficial Midea Brasil para olla de presión.
+- Blog oficial Midea México.
+- TrendTIC Chile (recetas específicas para la Daily Food).
+- Adaptaciones de recetas de ollas eléctricas a presión, siempre marcadas como
+  adaptadas y con aviso de ajuste de tiempos.
+
+Los enlaces completos por receta están en `data/recipes.json` y agrupados en
+`data/recipes.meta.json`.
+
+## Seguridad
+
+Esta app es una guía, no un control remoto de la olla. Respeta siempre el manual
+del fabricante: límites de llenado, válvula limpia, liberación de presión segura
+y superficie estable. Los tiempos de las recetas adaptadas pueden requerir ajuste
+la primera vez.
+
+## Datos y privacidad
+
+Todo el estado (progreso, estrellas, notas) se guarda en `localStorage` del
+navegador bajo `dailychef.state.v1`. No se envía nada a ningún servidor. Si se
+borran los datos del sitio, se puede restaurar desde un respaldo exportado.
