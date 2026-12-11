@@ -1,3 +1,4 @@
+import { isMachineProgram } from "../device.js";
 import {
   acknowledgeSafety,
   advance,
@@ -47,33 +48,98 @@ const RISK_COPY = {
 
 let timerContext = null;
 
+const STOPWORDS = new Set([
+  "con", "sin", "para", "tipo", "fresco", "fresca", "picado", "picada",
+  "rallado", "rallada", "en", "de", "la", "el", "los", "las", "y", "o",
+  "al", "del", "un", "una", "unos", "unas", "grande", "grandes", "mediano",
+  "mediana", "pequeno", "pequena", "troceado", "troceada", "cubos", "tiras",
+  "rodajas", "laminado", "laminada", "molida", "entera", "entero",
+]);
+
+function normalizeText(text) {
+  return String(text ?? "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "");
+}
+
+/** Ingredients whose name appears in the step text (best effort, no recipe changes). */
+function matchedIngredients(recipe, step) {
+  const text = normalizeText(step.text);
+  return recipe.ingredients.filter((ingredient) => {
+    const tokens = normalizeText(ingredient.item)
+      .split(/[^a-z0-9]+/)
+      .filter((token) => token.length >= 3 && !STOPWORDS.has(token));
+    return tokens.some((token) => text.includes(token) || text.includes(token.replace(/s$/, "")));
+  });
+}
+
+function groupIngredients(ingredients) {
+  const groups = new Map();
+  for (const ingredient of ingredients) {
+    const name = ingredient.group || "Ingredientes";
+    if (!groups.has(name)) groups.set(name, []);
+    groups.get(name).push(ingredient);
+  }
+  return [...groups.entries()];
+}
+
+function ingredientRowHTML(ingredient) {
+  const qty = [ingredient.qty, ingredient.unit].filter(Boolean).join(" ");
+  return `<li class="ing"><span class="ing__qty">${esc(qty) || "—"}</span><span class="ing__item">${esc(ingredient.item)}</span></li>`;
+}
+
+function closeSheet(sheet) {
+  if (!sheet || sheet.hidden) return;
+  sheet.classList.remove("is-open");
+  document.body.classList.remove("sheet-open");
+  window.setTimeout(() => {
+    if (!sheet.classList.contains("is-open")) sheet.hidden = true;
+  }, 180);
+}
+
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+  const sheet = document.getElementById("ingredientSheet");
+  if (sheet && !sheet.hidden) closeSheet(sheet);
+});
+
 subscribe(() => {
   const slot = document.getElementById("timerSlot");
   if (!slot || !timerContext) return;
-  slot.innerHTML = timerInnerHTML(timerContext.recipeId, timerContext.stepIndex, timerContext.step);
+  slot.innerHTML = timerInnerHTML(
+    timerContext.recipeId,
+    timerContext.stepIndex,
+    timerContext.step,
+    timerContext.machineStep,
+  );
 });
 
-function timerInnerHTML(recipeId, stepIndex, step) {
+function timerInnerHTML(recipeId, stepIndex, step, machineStep = false) {
   const minutes = step.device?.timeMinutes;
   if (!minutes) return "";
 
   const active = getTimerState();
+  const reminder = machineStep
+    ? '<p class="timer-box__hint">La olla tiene su propio tiempo: este aviso es solo un recordatorio y no la detiene.</p>'
+    : "";
 
   if (isTimerFor(recipeId, stepIndex)) {
     if (active && active.done) {
       return `
         <div class="timer-box__row">
-          <span class="timer-box__label">¡Tiempo cumplido!</span>
-          <span class="timer-display is-done">Listo</span>
+          <span class="timer-box__label">${machineStep ? "Recordatorio cumplido" : "¡Tiempo cumplido!"}</span>
+          <span class="timer-display is-done">${machineStep ? "Espera el bip de la olla" : "Listo"}</span>
         </div>
         <button type="button" class="btn btn--ghost" data-action="stop-timer">Detener alarma</button>`;
     }
     return `
       <div class="timer-box__row">
-        <span class="timer-box__label">Temporizador en curso</span>
+        <span class="timer-box__label">${machineStep ? "Recordatorio en curso" : "Temporizador en curso"}</span>
         <span class="timer-display">${formatRemaining(active ? active.remainingMs : 0)}</span>
       </div>
-      <button type="button" class="btn btn--ghost" data-action="stop-timer">Detener temporizador</button>`;
+      <button type="button" class="btn btn--ghost" data-action="stop-timer">Detener temporizador</button>
+      ${reminder}`;
   }
 
   if (active && !active.done) {
@@ -87,11 +153,12 @@ function timerInnerHTML(recipeId, stepIndex, step) {
 
   return `
     <div class="timer-box__row">
-      <span class="timer-box__label">Temporizador del paso</span>
+      <span class="timer-box__label">${machineStep ? "Recordatorio opcional" : "Temporizador del paso"}</span>
       <span class="timer-display">${formatClock(minutes)}</span>
     </div>
+    ${reminder}
     <button type="button" class="btn btn--primary" data-action="start-timer">
-      Iniciar temporizador (${minutes} min)
+      ${machineStep ? "Iniciar recordatorio" : "Iniciar temporizador"} (${minutes} min)
     </button>`;
 }
 
@@ -153,6 +220,12 @@ export function render(container, ctx, recipeId) {
     }
 
     const button = event.target.closest("[data-action]");
+
+    if (event.target.id === "ingredientSheet") {
+      closeSheet(event.target);
+      return;
+    }
+
     if (!button) return;
 
     switch (button.dataset.action) {
@@ -160,6 +233,21 @@ export function render(container, ctx, recipeId) {
         acknowledgeSafety(recipeId);
         renderAll();
         break;
+      case "open-ingredients": {
+        const sheet = document.getElementById("ingredientSheet");
+        if (sheet) {
+          sheet.hidden = false;
+          document.body.classList.add("sheet-open");
+          requestAnimationFrame(() => sheet.classList.add("is-open"));
+          sheet.querySelector(".sheet__close")?.focus();
+        }
+        break;
+      }
+      case "close-ingredients": {
+        const sheet = document.getElementById("ingredientSheet");
+        if (sheet) closeSheet(sheet);
+        break;
+      }
       case "back":
         goBack(recipeId);
         renderStep();
@@ -241,8 +329,11 @@ export function render(container, ctx, recipeId) {
     const reviewing = index < current.progressStep;
     const isLast = index === total - 1 && index === current.progressStep;
     const percent = Math.round(((index + 1) / total) * 100);
+    const machineStep = isMachineProgram(step.device?.function);
+    const currentIngredients = matchedIngredients(recipe, step);
+    const groups = groupIngredients(recipe.ingredients);
 
-    timerContext = { recipeId, stepIndex: index, step };
+    timerContext = { recipeId, stepIndex: index, step, machineStep };
 
     container.innerHTML = `
       <div class="page cook">
@@ -253,7 +344,10 @@ export function render(container, ctx, recipeId) {
           </div>
           <div class="cook-top__row">
             <span class="cook-top__title">${esc(recipe.title)}</span>
-            <button type="button" class="fchip" data-action="restart">Reiniciar</button>
+            <div class="cook-top__tools">
+              <button type="button" class="fchip" data-action="open-ingredients">Ingredientes</button>
+              <button type="button" class="fchip" data-action="restart">Reiniciar</button>
+            </div>
           </div>
           <div class="progressbar" role="progressbar" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${index + 1}">
             <div class="progressbar__fill" style="width:${percent}%"></div>
@@ -280,11 +374,18 @@ export function render(container, ctx, recipeId) {
         <div class="step-card">
           <div class="step-number">Paso ${index + 1}</div>
           <p class="step-text">${esc(step.text)}</p>
-          <div class="chips">${deviceChips(step)}</div>
+          <div class="chips">${deviceChips(step, { targetTime: machineStep })}</div>
+          ${
+            machineStep && step.device?.timeMinutes
+              ? `<div class="device-note">
+                   <strong>La olla manda.</strong>&nbsp;Este programa tiene su propio tiempo y avisa con un bip. Si el panel muestra otro tiempo, ajústalo con «+» / «−» antes de que empiece la cuenta.
+                 </div>`
+              : ""
+          }
           ${step.tip ? `<div class="step-tip"><strong>Tip:</strong> ${esc(step.tip)}</div>` : ""}
           ${
             step.timer && step.device?.timeMinutes
-              ? `<div class="timer-box" id="timerSlot">${timerInnerHTML(recipeId, index, step)}</div>`
+              ? `<div class="timer-box" id="timerSlot">${timerInnerHTML(recipeId, index, step, machineStep)}</div>`
               : ""
           }
         </div>
@@ -293,7 +394,39 @@ export function render(container, ctx, recipeId) {
           <button type="button" class="btn btn--ghost" data-action="back" ${index === 0 ? "disabled" : ""}>Atrás</button>
           <button type="button" class="btn btn--primary" data-action="next">${isLast ? "Terminar" : "Siguiente"}</button>
         </div>
-      </div>`;
+      </div>
+
+      <div class="sheet-backdrop" id="ingredientSheet" hidden>
+          <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="ingredientSheetTitle">
+            <div class="sheet__head">
+              <div>
+                <h2 class="sheet__title" id="ingredientSheetTitle">Ingredientes</h2>
+                <p class="sheet__sub">Paso ${index + 1} de ${total} · ${recipe.servings} ${recipe.servings === 1 ? "porción" : "porciones"}</p>
+              </div>
+              <button type="button" class="sheet__close" data-action="close-ingredients" aria-label="Cerrar ingredientes">×</button>
+            </div>
+            <div class="sheet__body">
+              ${
+                currentIngredients.length
+                  ? `<div class="sheet__current">
+                       <div class="sheet__label">En este paso</div>
+                       <ul class="ing-list">${currentIngredients.map(ingredientRowHTML).join("")}</ul>
+                     </div>`
+                  : ""
+              }
+              <div class="sheet__label">Toda la receta</div>
+              ${groups
+                .map(
+                  ([group, items]) => `
+                <div class="ing-group">
+                  <div class="ing-group__name">${esc(group)}</div>
+                  <ul class="ing-list">${items.map(ingredientRowHTML).join("")}</ul>
+                </div>`,
+                )
+                .join("")}
+            </div>
+          </section>
+        </div>`;
   }
 
   function renderFinish() {

@@ -60,6 +60,7 @@ function route() {
   window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
   setActiveTab(section);
   document.body.classList.toggle("is-cooking", section === "recipe" && action === "cook");
+  document.body.classList.remove("sheet-open");
 
   if (section === "recipe" && param && action === "cook") {
     guided.render(view, ctx, param);

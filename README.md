@@ -22,6 +22,8 @@ panel, memoria de progreso y valoración personal.
 | Recetas propias | Formulario para crear y editar recetas: ingredientes con medidas, equipo, notas, pasos con función/tiempo/tapa/válvula/nivel, tips y temporizador. Se marcan en verde como «Mía» y entran al respaldo. |
 | Confianza | Las recetas no verificadas en la olla muestran un sello ámbar «Estimada» en la biblioteca, el detalle y el modo guiado. |
 | Ingredientes | Lista agrupada para preparar todo antes de encender la olla. |
+| Ingredientes en cocción | Botón «Ingredientes» dentro del modo guiado: abre una hoja con todas las cantidades y resalta los ingredientes que menciona el paso actual. |
+| Tiempos de la olla | El temporizador de la app es un recordatorio opcional; el tiempo real lo maneja el programa de la olla. |
 | Modo guiado | Un paso por pantalla, chips de función/tiempo/válvula/nivel/tapa, tips. |
 | Memoria | «Siguiente» avanza; «Atrás» revisa sin perder el avance real; «Volver a donde quedé» retoma. Sobrevive cerrar la app. |
 | Temporizador | Cuenta regresiva por paso, con alarma sonora y vibración; sigue activo al navegar. |
@@ -82,6 +84,29 @@ recetas equivalentes de ollas a presión, pero no se probaron en la Daily Food
 5.7 L. Los tiempos son razonables, no definitivos: la app te avisa en el
 detalle y al entrar al modo guiado. Ajustá la primera vez y, si queda bien,
 anotá el cambio en «Mi nota personal».
+
+## Cómo funcionan los tiempos
+
+El temporizador de la app es un reloj independiente: **no controla ni detiene
+la olla**. Los programas (Carne, Pollo, Sopa, Verduras, Cocción Lenta, etc.)
+tienen su propio tiempo y avisan con un bip cuando terminan y pasan a
+«Mantener Caliente».
+
+- En los pasos con programa, la app muestra **«Tiempo objetivo»** y un
+  **recordatorio opcional**. Si el panel de la olla muestra otro tiempo, se
+  ajusta con «+» / «−» antes de que empiece la cuenta. La cazuela de vacuno,
+  por ejemplo, usa los 40 minutos que trae el programa Sopa en este modelo.
+- En los pasos manuales (Saltear, Mi Receta, liberación natural de presión), la
+  app funciona como temporizador de cocina normal.
+- **Nunca abras la olla porque suena la app**: esperá el bip de la olla o que
+  la presión haya bajado. El aviso de la app es solo para no olvidarte.
+
+## Ingredientes durante la cocción
+
+Dentro del modo guiado, tocá **«Ingredientes»** (arriba, junto a «Reiniciar»):
+se abre una hoja con todas las cantidades por grupo. Si el paso actual menciona
+ingredientes, aparecen primero en **«En este paso»**, sin salir de la pantalla
+ni perder el progreso.
 
 ## Desarrollo local
 

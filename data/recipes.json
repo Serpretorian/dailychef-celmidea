@@ -2250,7 +2250,7 @@
       "category": "Sopas y cazuelas",
       "servings": 6,
       "difficulty": "facil",
-      "totalMinutes": 95,
+      "totalMinutes": 100,
       "tags": [
         "chilena",
         "carne",
@@ -2381,15 +2381,15 @@
           "timer": false
         },
         {
-          "text": "Presiona «Sopa» y deja cocinar a presión.",
+          "text": "Presiona «Sopa». El programa arranca con 40 minutos; si quieres otro tiempo, ajústalo con «+» / «−» y espera el bip.",
           "device": {
             "function": "Sopa",
-            "timeMinutes": 25,
+            "timeMinutes": 40,
             "lid": "cerrada",
             "valve": "Sealing",
             "level": "A Punto"
           },
-          "tip": null,
+          "tip": "El temporizador de la app es solo un recordatorio: la olla tiene el suyo y no se detiene con la app.",
           "timer": true
         },
         {
@@ -2418,7 +2418,7 @@
         }
       ],
       "notes": [
-        "Receta de TrendTIC para la Midea Daily Food; el tiempo de «Sopa» se fijó en 25 minutos según el texto original."
+        "Receta de TrendTIC para la Midea Daily Food. El programa Sopa de este modelo arranca en 40 minutos; el texto original no especifica otro tiempo."
       ],
       "image": null
     },

@@ -55,7 +55,7 @@ export function starRow(stars, { interactive = false, extraClass = "" } = {}) {
 }
 
 /** Device instruction chips for one recipe step. */
-export function deviceChips(step) {
+export function deviceChips(step, { targetTime = false } = {}) {
   const device = step.device ?? {};
   const chips = [];
 
@@ -66,7 +66,7 @@ export function deviceChips(step) {
   }
   if (device.timeMinutes) {
     chips.push(
-      `<span class="chip chip--time"><span class="chip__label">Tiempo</span>${esc(fmtMinutes(device.timeMinutes))}</span>`,
+      `<span class="chip chip--time"><span class="chip__label">${targetTime ? "Tiempo objetivo" : "Tiempo"}</span>${esc(fmtMinutes(device.timeMinutes))}</span>`,
     );
   }
   if (device.level) {
