@@ -1,4 +1,4 @@
-const CACHE = "dailychef-v1.3.1";
+const CACHE = "dailychef-v1.3.2";
 
 const ASSETS = [
   "./",
@@ -25,10 +25,25 @@ const ASSETS = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((cache) => cache.addAll(ASSETS))
-      .then(() => self.skipWaiting()),
+    (async () => {
+      const cache = await caches.open(CACHE);
+      // Fetch with cache: "reload" so a fresh deployment never precaches a
+      // stale asset from the browser's HTTP cache (GitHub Pages sends
+      // cache-control: max-age=600).
+      await Promise.all(
+        ASSETS.map(async (asset) => {
+          const request = new Request(new URL(asset, self.location.href).href, {
+            cache: "reload",
+          });
+          const response = await fetch(request);
+          if (!response.ok) {
+            throw new Error(`No se pudo precachear ${asset} (HTTP ${response.status}).`);
+          }
+          await cache.put(request, response);
+        }),
+      );
+      await self.skipWaiting();
+    })(),
   );
 });
 
