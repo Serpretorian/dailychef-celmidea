@@ -93,9 +93,11 @@ tienen su propio tiempo y avisan con un bip cuando terminan y pasan a
 «Mantener Caliente».
 
 - En los pasos con programa, la app muestra **«Tiempo objetivo»** y un
-  **recordatorio opcional**. Si el panel de la olla muestra otro tiempo, se
-  ajusta con «+» / «−» antes de que empiece la cuenta. La cazuela de vacuno,
-  por ejemplo, usa los 40 minutos que trae el programa Sopa en este modelo.
+  **recordatorio opcional**. La olla empieza a contar cuando alcanza la
+  presión, así que su bip puede llegar después del recordatorio aunque los
+  minutos coincidan. Si el panel de la olla muestra otro tiempo, se ajusta con
+  «+» / «−» antes de que empiece la cuenta. La cazuela de vacuno, por ejemplo,
+  usa los 40 minutos que trae el programa Sopa en este modelo.
 - En los pasos manuales (Saltear, Mi Receta, liberación natural de presión), la
   app funciona como temporizador de cocina normal.
 - **Nunca abras la olla porque suena la app**: esperá el bip de la olla o que

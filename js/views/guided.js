@@ -378,7 +378,7 @@ export function render(container, ctx, recipeId) {
           ${
             machineStep && step.device?.timeMinutes
               ? `<div class="device-note">
-                   <strong>La olla manda.</strong>&nbsp;Este programa tiene su propio tiempo y avisa con un bip. Si el panel muestra otro tiempo, ajústalo con «+» / «−» antes de que empiece la cuenta.
+                   <strong>La olla manda.</strong>&nbsp;Este programa tiene su propio tiempo y empieza a contar al alcanzar la presión, así que su bip puede llegar después de este recordatorio. Si el panel muestra otro tiempo, ajústalo con «+» / «−» antes de que empiece la cuenta.
                  </div>`
               : ""
           }
